@@ -1,0 +1,1245 @@
+                                                                        ANEXO I
+                         TABELA DE CLASSIFICAÇÃO DE VEÍCULOS CONFORME TIPO/MARCA/ESPÉCIE/CARROCERIAS
+Tipo            Marca Espécie          Carrocerias Possíveis
+2-Ciclomotor    0     1-Passageiro     999-Nenhuma
+                      1-Passageiro     999-Nenhuma
+3-Motoneta      0
+                      2-Carga          999-Nenhuma
+                      1-Passageiro     999-Nenhuma                  119-SideCar
+4-Motocicleta   0     2-Carga          999-Nenhuma                  119-SideCar
+                      6-Especial       101-Ambulância               104-Bombeiro
+                      1-Passageiro     999-Nenhuma                  108-Carroc Fech
+5-Triciclo      0     2-Carga          999-Nenhuma                  102-Basculante                107-Carroc Aber               108-Carroc Fech
+                      6-Especial       101-Ambulância               104-Bombeiro
+                      1-Passageiro     999-Nenhuma                  105-Buggy                     110-Conversível
+6-Automóvel     1                      101-Ambulância               104-Bombeiro                  111-Funeral                   115-Limusine
+                      6-Especial
+                                       124- Transp Presos           178-Comércio
+                          1-Passageiro 999-Nenhuma                  190-Transporte Escolar
+                                       101-Ambulância               104-Bombeiro                  111-Funeral                   124-Transp Presos
+7-Micro-ônibus 4                       125-Transp Recr              126-Transp Trabalh            178-Comércio                  191-Transporte de Valores
+                          6-Especial
+                                       192-Transp De Valores/
+                                       Mec Operac
+                          1-Passageiro 999-Nenhuma                  190-Transporte Escolar
+                                       101-Ambulância               104-Bombeiro                  111-Funeral                   124-Transp Presos
+8-Ônibus        4                      125-Transp Recr              126-Transp Trabalh            178-Comércio                  191-Transporte de Valores
+                          6-Especial
+                                       192-Transp De Valores/
+                                       Mec Operac
+                          1-Passageiro 123-Transporte de militar    124-Transp Presos             125-Transp Recr               126-Transp Trabalh
+                                       102-Basculante               107-Carroc Aber               108-Carroc Fech               109-Chassi Contêiner
+                                       116-Mec Operac               118-Prancha                   120-Silo                      121-Tanque
+                                       127-Contêiner/ Carroc
+                                                                    128-Prancha Contêiner         132-Intercambiável            133-Roll-on Roll-off
+                                       Aber
+                          2-Carga
+                                       143-Transp Toras             145-Carroc Aber/ Mec Operac   146-Carroc Fech/ Mec Operac   179-Transp Granito
+10-Reboque      6 ou 7
+                                       180-Silo/ Basculante         181-Basc/ Mec Operac          193-Tanque Produto Perigoso   257-VTAV
+                                                                    268-Transp. Cilindros
+                                        262-VTAV/Mec. Operac.
+                                                                    Interligados
+                                        101-Ambulância              104-Bombeiro                  111-Funeral                   122-Trailler
+                          6-Especial    130-Trio Elétrico           131-Dolly                     191-Transporte de Valores     267-VTAV/Trailler
+                                        272 -Atenuador de impacto
+                        1-Passageiro 123-Transporte de militar   124-Transp Presos                125-Transp Recr                   126-Transp Trabalh
+                                     102-Basculante              107-Carroc Aber                  108-Carroc Fech                   109-Chassi Contêiner
+                                     116-Mec Operac              118-Prancha                      120-Silo                          121-Tanque
+                                     127-Contêiner/ Carroc
+                                                                 128-Prancha Contêiner            132-Intercambiável                133-Roll-on Roll-off
+                                     Aber
+11-                     2-Carga      143-Transp Toras            145-Carroc Aber/ Mec Operac      146-Carroc Fech/ Mec Operac       179-Transp Granito
+               6 ou 7
+Semirreboque                                                                                                                        251-Transporte Toras/ Mec
+                                      180-Silo/ Basculante       181-Basc/ Mec Operac             193-Tanque Produto Perigoso
+                                                                                                                                    Operac
+                                                                                                  268- Transp. Cilindros
+                                      257-VTAV                   262-VTAV/Mec. Operac
+                                                                                                  Interligados
+                                      101-Ambulância             104-Bombeiro                     111-Funeral                       122-Trailler
+                        6-Especial
+                                      130-Trio Elétrico          131-Dolly                        191-Transporte de Valores         267-VTAV/Trailler
+                        3-Misto       999-Nenhuma                190-Transporte Escolar
+13-Camioneta   2                      101-Ambulância             104-Bombeiro                     111-Funeral                       115-Limusine
+                        6-Especial
+                                      124-Transporte de Presos   178-Comércio                     189 - Som
+                                      102-Basculante             107-Carroc Aber                  108-Carroc Fech                   109-Chassi Contêiner
+                                      112-Furgão                 116-Mec Operac                   118-Prancha                       120-Silo
+                                      121-Tanque                 127-Contêiner/Carroc Aberta      128-Prancha Contêiner             133-Roll-on Roll-off
+                                      135-Carroc Aber/ Cab
+                                                                 138-Carroc Fech/ Cab Estendida   140-Carroc Aber/ Intercambiável 143-Transp Toras
+                                      Estendida
+                                      144-Inacabada/ Cab
+                                                                 145-Carroc Aber/ Mec Operac      146-Carroc Fech/ Mec Operac       147-Tanque/ Mec Operac
+                                      Estendida
+                                                                150-Carroc Aber/ Mec Operac/      153-Carroc Fech/ Mec Operac/
+                                      148-Prancha/ Mec Operac                                                                       156-Tanque/ Cab Estendida
+                                                                Cab Estendida                     Cab Estendida
+                                      159-Tanque/ Mec Operac/ 162-Roll-on Roll-off/ Cab                                             168-Prancha/ Cab
+                                                                                                  165-Basculante/Cab Estendida
+                                      Cab Estendida             Estendida                                                           Estendida
+14-Caminhão    3
+                        2-Carga       171-Prancha/ Mec Operac/ 174-Carroc Aber/
+                                                                                                  179-Transp Granito                180-Silo/ Basculante
+                                      Cab Estendida             Intercambiável/ Cab Estendida
+                                      181-Basculante/ Mec       182-Chassi Contêiner/ Cab
+                                                                                                  183-Mec Operac/ Cab Estendida 184-Silo/ Cab Estendida
+                                      Operac                    Estendida
+                                      185-Contêiner/ Carroc     186-Prancha Contêiner/ Cab                                          188-Silo/ Basculante/ Cab
+                                                                                                  187-Transp Toras/ Cab Estendida
+                                      Aber/ Cab Estendida       Estendida                                                           Estendida
+                                      193-Tanque Produto                                          195- Transp de Granito/ Cab       196-Basculante/ Mec
+                                                                194-Inacabada
+                                      Perigoso                                                    Estendida                         Operac/ Cab Estendida
+                                      241-Tanque Produto        246-Tanque Produto Perigoso/      247-Tanque Produto Perigoso/      251-Transporte Toras/ Mec
+                                      Perigoso/ Cab Estendida   Mec Operac                        Mec Operac/ Cab Estendida         Operac
+                                      252-Transporte Toras/ Mec
+                                                                256-Comboio                       257-VTAV                          258-VTAV/Cab. Estendida
+                                      Operac/ Cab Estendida
+             262-VTAV/Mec.                263-VTAV/cab. Estendida/Mec.                                      306 – Mec Operac / Roll-on
+                                                                         269-Comboio/Cab Estendida
+             Operacional                  Operacional                                                       Roll-off
+             101-Ambulância               104-Bombeiro                   111-Funeral                        115-Limusine
+             123- Transporte de militar   124-Transp Presos              125-Transp Recr                    126-Transp Trabalh
+                                                                         136-Carroc Aber/ Cab
+             130-Trio Elétrico            134-Carroc Aber/ Cab Dupla                                        137-Carroc Fech/ Cab Dupla
+                                                                         Suplementar
+             139-Carroc Fech/ Cab                                                                           149-Carroc Aber/ Mec
+                                          141-Cab Dupla/ Inacabada       142-Mec Operac/ Cab Dupla
+             Suplementar                                                                                    Operac/ Cab Dupla
+             151- Carroc Aber/ Mec        152-Carroc Fech/ Mec Operac/   154-Carroc Fech/ Mec Operac/
+                                                                                                            155-Tanque/ Cab Dupla
+             Operac/ Cab Suplementar      Cab Dupla                      Cab Suplementar
+             157-Tanque/ Cab              158-Tanque/ Mec Operac/ Cab    160-Tanque/ Mec Operac/ Cab        161-Roll-on Roll-off/ Cab
+             Suplementar                  Dupla                          Suplementar                        Dupla
+             163-Roll-on Roll-off/ Cab                                   166-Basculante/ Cab
+                                          164-Basculante/ Cab Dupla                                         167-Prancha/ Cab Dupla
+             Suplementar                                                 Suplementar
+             169-Prancha/ Cab             170-Prancha/ Mec Operac/ Cab   172-Prancha/ Mec Operac/ Cab       173-Carroc Aber/
+             Suplementar                  Dupla                          Suplementar                        Intercambiável/ Cab Dupla
+             175-Carroc Aber/
+             Intercambiável/ Cab          176-Carroc Aber/ Cab Tripla    177-Carroc Fech/ Cab Tripla        178-Comércio
+             Suplementar
+                                          192-Transp De Valores/ Mec
+6-Especial   191-Transporte de Valores                                   197-Chassi Contêiner/ Cab Dupla 198-Silo/ Cab Dupla
+                                          Operac
+             199-Contêiner/ Carroc        200-Prancha Contêiner/ Cab                                        202-Transp de Granito/ Cab
+                                                                         201-Transp Toras/ Cab Dupla
+             Aber/ Cab Dupla              Dupla                                                             Dupla
+             203-Silo/ Basculante/ Cab    204-Basculante/ Mec Operac /   206-Chassi Contêiner/ Cab          207-Mec Operac/ Cab
+             Dupla                        Cab Dupla                      Suplementar                        Suplementar
+                                          209-Contêiner/ Carroc Aber/    210-Prancha Contêiner/ Cab         211-Transp Toras/ Cab
+             208-Silo/ Cab Suplementar
+                                          Cab Suplementar                Suplementar                        Suplementar
+             212-Transp de Granito/       213-Silo/ Basculante/ Cab      214-Basculante/ Mec Operac /       215-Inacabada/ Cab
+             Cab Suplementar              Suplementar                    Cab Suplementar                    Suplementar
+                                                                                                            220-Chassi Contêiner/ Cab
+             217-Basculante/ Cab Linear 218-Carroc Aberta/ Cab Linear    219-Carroc Fechada/ Cab Linear
+                                                                                                            Linear
+             221-Mec Operac/ Cab
+                                          222-Prancha/ Cab Linear        223-Silo/ Cab Linear               224-Tanque/ Cab Linear
+             Linear
+             225-Contêiner/ Carroc        226-Prancha Contêiner/ Cab                                      228-Transp Toras/ Cab
+                                                                         227-Roll-on Roll-off/ Cab Linear
+             Aber/ Cab Linear             Linear                                                          Linear
+             229-Aberta/                  230-Carroc Aberta/ Mec         231-Carroc Fech/ Mec Operac/     232-Tanque/ Mec Operac/
+             Intercambiável/ Cab Linear   Operac/ Cab Linear             Cab Linear                       Cab Linear
+             233-Cab Linear/ Prancha/     234-Transp de Granito/ Cab                                      236-Basculante/ Mec
+                                                                         235-Silo/ Basculante/ Cab Linear
+             Mec Operac                   Linear                                                          Operac/ Linear
+                                                                                                                             242-Tanque Produto
+                                237-Inacabada/ Cab Linear    239-Mec operac/ Cab Tripla     240-Inacabada/ Cab Tripla
+                                                                                                                             Perigoso/ Cab Dupla
+                                                                                                                             249-Tanque Produto
+                                243-Tanque Produto        244-Tanque Produto Perigoso/      248-Tanque Produto Perigoso/
+                                                                                                                             Perigoso/ Mec Operac/ Cab
+                                Perigoso/ Cab Suplementar Cab Linear                        Mec Operac/ Cab Dupla
+                                                                                                                             Suplementar
+                                250-Tanque Produto
+                                                             253-Transporte Toras/ Mec      254-Transporte Toras/ Mec        255-Transporte Toras/ Mec
+                                Perigoso/ Mec Operacl/
+                                                             Operacl/ Cab Dupla             Operac/ Cab Suplementar          Operac/ Cab Linear
+                                Cab Linear
+                                                                                                                             264-VTAV/Cab. Linear/Mec.
+                                259-VTAV/Cab. Linear         260-VTAV/Cab. Dupla            261-VTAV/Cab. Tripla
+                                                                                                                             Operac.
+                                265-VTAV/Cab. Dupla/Mec.     266-VTAV/Cab. Tripla/Mec.      273-Basculante/Cab. Estendida    274 -Carroc Aberta/Cab.
+                                Operac.                      Operac.                        Linear                           Estendida Linear
+                                275 -Carroc Fechada/Cab.     276 -Chassi Conteiner/ Cab.    277 -Mec. Operacional/Cab.       278 -Prancha/Cab.
+                                Estendida Linear             Estendida Linear               Estendida Linear                 Estendida Linear
+                                                                                                                             282 -Prancha
+                                279 -Silo/Cab. Estendida     280 -Tanque/Cab. Estendida     281 -Conteiner/Carroc
+                                                                                                                             Conteiner/Cab. Estendida
+                                Linear                       Linear                         Aber/Cab. Estendida Linear
+                                                                                                                             Linear
+                                                                                            285 -Aberta/                     286 -Carroc Aber. /Mec.
+                                283 -Roll-on Roll-off/Cab.   284 -Transp Toras/Cab.
+                                                                                            Intercambiável/Cab. Estendida    peracional/ Cab. Estendida
+                                Estendida Linear             Estendida Linear
+                                                                                            Linear                           Linear
+                                287 -Carroc Fech/ Mec
+                                                             288 -Tanque/ Mec Operac/ Cab   289 - Prancha/ Mec Operac/       290 -Transp de Granito/
+                                Operac /Cab. Estendida
+                                                             Estendida Linear               Cab. Estendida Linear            Cab. Estendida Linear
+                                Linear
+                                                                                                                             294 -Tanque Produto
+                                291 -Silo/ Basculante/ Cab. 292 -Basculante/mecanismo       293 -Tanque Produto
+                                                                                                                             Perigoso/ Mec Operac/Cab.
+                                Estendida Linear            operac/Cab. Estendida Linear    Perigoso/Cab. Estendida Linear
+                                                                                                                             Estendida Linear
+                                296 -Transporte Toras/
+                                Mec Operac/ Cab.             297 -Comboio/Cab Dupla         298 -Comboio/Cab Suplementar     299 -Comboio/Cab Linear
+                                Estendida Linear
+                                300 -Comboio/Cab             301 - VTAV/Cabine Estendida    302 - VTAV/Cabine Estendida      303 - Inacabada /Cabine
+                                Estendida Linear             Linear                         Linear/Mecanismo Operacional     Estendida Linear
+                                304 - Comércio/ Cabine       305 - Comércio/ Estendida
+                                Linear                       Linear
+                                                                                                                             183-Mec Operac/ Cab
+                   5-Tração     999-Nenhuma                  116-Mec Operac                 129-Cab Estendida
+                                                                                                                             Estendida
+17-Caminhão-                    104-Bombeiro                 106-Cab Dupla                 142-Mec Operac/Cab Dupla          191-Transporte de Valores
+               3
+trator                          205-Cab Suplementar          216-Cab Linear                221-Mec Operac/ Cab Linear        238-Cab Tripla
+                   6-Especial
+                                239-Mec Operac/ Cab          277-Mec Operac/ Cab Estendida
+                                                                                           295 -Cabine Estendida Linear
+                                Tripla                       Linear
+18-Tr Rodas    5   5-Tração     999-Nenhuma
+19-Tr Esteiras   5   5-Tração       999-Nenhuma
+20-Tr Misto      5   5-Tração       999-Nenhuma
+                     1-Passageiro   999-Nenhuma
+21-Quadriciclo   0
+                     2-Carga        999-Nenhuma
+22-Chassi            1-Passageiro   Não se aplica
+                 9
+Plataforma           6-Especial     Não se aplica
+                                    102-Basculante              107-Carroc Aber                 108-Carroc Fech                112-Furgão
+                                                                                                                               135-Carroc Aber/ Cab
+                                    116-Mec Operac              121-Tanque                      132-Intercambiavel
+                                                                                                                               Estendida
+                                    138-Carroc Fech/ Cab        140-Carroc Abert/                                              145-Carroc Aber/ Mec
+                                                                                                144-Inacabada/ Cab Estendida
+                                    Estendida                   Intercambiável                                                 Operac
+                                    146-Carroc Fech/ Mec        150-Carroc Aber/ Mec Operac/    153-Carroc Fech/ Mec Operac/
+                                                                                                                               156-Tanque/ Cab Estendida
+                                    Operac                      Cab Estendida                   Cab Estendida
+                     2-Carga        165-Basculante/Cab          174-Carroc Aber/                                               183-Mec Operac/ Cab
+                                                                                                181-Basc/ Mec Operac
+                                    Estendida                   Intercambiável/ Cab Estendida                                  Estendida
+                                    193-Tanque Produto                                          196-Basculante/ Mec Operac/
+                                                                194-Inacabada                                                  256-Comboio
+                                    Perigoso                                                    Cab Estendida
+                                                                                                                               263-VTAV/Cab.
+                                    257-VTAV                    258-VTAV/Cab. Estendida         262-VTAV/Mec. Operac
+                                                                                                                               Estendida/Mec. Operac.
+                                    246-Tanque Produto
+                                    Perigoso/Mec. Operac
+                                    101-Ambulância              104-Bombeiro                    111-Funeral                    115-Limusine
+23-
+                 2                  123-Transporte de militar   124-Transp Presos               125-Transp Recre               126-Transp Trabalh
+Caminhonete
+                                                                                                136-Carroc Aber/ Cab
+                                    130-Trio Elétrico           134-Carroc Aber/ Cab Dupla                                     137-Carroc Fech/ Cab Dupla
+                                                                                                Suplementar
+                                    139-Carroc Fech/ Cab                                                                       149-Carroc Aber/ Mec
+                                                                141-Cab Dupla/ Inacabada        142-Mec Operac/ Cab Dupla
+                                    Suplementar                                                                                Operac/ Cab Dupla
+                                    151- Carroc Aberta/ Mec     152-Carroc Fech/ Mec Operac/    154-Carroc Fech/ Mec Operac/
+                                                                                                                               155-Tanque/ Cab Dupla
+                                    Operac/ Cab Suplementar     Cab Dupla                       Cab Suplementar
+                                                                                                175-Carroc Aber/
+                     6-Especial                                 173-Carroc Aber/
+                                    164-Basculante/Cab Dupla                                    Intercambiável/ Cab            176-Carroc Aber/ Cab Tripla
+                                                                Intercambiável/ Cab Dupla
+                                                                                                Suplementar
+                                    177-Carroc Fech/ Cab
+                                                                178-Comércio                    189-Som                        191-Transporte de Valores
+                                    Tripla
+                                    207-Mec Operac/ Cab         215-Inacabada/ Cab
+                                                                                                239-Mec Operac/ Cab Tripla     240-Inacabada/ Cab Tripla
+                                    Suplementar                 Suplementar
+                                                                                                                               265-VTAV/Cab. Dupla/Mec.
+                                    245-Som/ Cab Dupla          260-VTAV/Cab. Dupla             261-VTAV/Cab. Tripla
+                                                                                                                               Operac.
+                                    270-Comércio/Cab Dupla      271-Comércio/Cabine Estendida
+                         3-Misto        999-Nenhuma                   107-Carroc Aber                 108-Carroc Fech                  113-Jipe
+25-Utilitário   2                       101-Ambulância                104-Bombeiro                    111-Funeral                      115-Limusine
+                          6-Especial
+                                        124-Transp Presos             178-Comércio
+26-Motor-casa 8           6-Especial    108-Carroc Fech
+Observação 1: As espécies 4-Competição e 7-Coleção devem ser registradas com o tipo e carrocerias originais do veículo.
+Observação 2: Os veículos com carroceria inacabada, em todas as suas variações apresentadas nesta Tabela, devem passar por complementação para fins de registro e
+licenciamento nos órgãos executivos de trânsito dos Estados e do Distrito Federal.
+Observação 3: Automóvel, camioneta, utilitário, caminhonete e caminhão, poderão ser utilizados como veículo de proteção, em obras de curta duração ou serviço
+móvel, com dispositivo atenuador de impacto montado em sua traseira.
+
+
+
+                                                                         ANEXO II
+                                                           DEFINIÇÕES DE CARROCERIAS
+Carroceria                    Definição
+ABERTA                        Compartimento simples sem teto destinado ao transporte de carga.
+AMBULÂNCIA                    Veículo que se destine exclusivamente ao transporte de enfermos dotados de dispositivos luminosos e sonoros.
+ATENUADOR DE IMPACTO          Veículo de proteção para obras de curta duração ou serviço móvel.
+                              Compartimento funcional constituído de compartimento aberto para o transporte de cargas com sistema de basculamento no sentido
+BASCULANTE
+                              lateral ou traseiro para o rápido escoamento.
+                              Veículo automotor de passageiro ou carga, destinado a proteger pessoas e mercadorias transportadas, que cumpre com os requisitos
+BLINDADA
+                              referentes à proteção contra arma de fogo.
+BOMBEIRO                      Veículo ou mecanismo operacional de segurança destinado à prevenção, proteção e extinção de incêndio.
+                              Automóvel para utilização especial em atividade de lazer, capaz de circular em terrenos arenosos, dotados de rodas e pneus largos,
+                              normalmente sem capota e portas. Além disso, estando o veículo com a massa em ordem de marcha, em superfície plana, com as rodas
+BUGGY                         dianteiras paralelas à linha de centro longitudinal do veículo e os pneus inflados com a pressão recomendada pelo fabricante, deverá
+                              apresentar um ângulo de ataque mínimo de 25º; um ângulo de saída mínimo de 20º; altura livre do solo, entre eixos, mínimo de 200
+                              mm e altura livre do solo, sob os eixos dianteiro e traseiro, mínimo de 180 mm.
+CABINE DUPLA                  Extensão da cabine com 2 (duas) fileiras de assentos e espécie especial.
+CABINE ESTENDIDA              Extensão da cabine sem alterar a lotação e a espécie do veículo original.
+CABINE LINEAR                 Cabine simples, com lotação igual a 4 (quatro) ocupantes dispostos em uma mesma linha de assento.
+CABINE ESTENDIDA LINEAR       Extensão da cabine simples, com lotação igual a 4 (quatro) ocupantes dispostos em uma mesma linha de assento.
+                              Equipamento veicular destinado ao transporte de passageiros, separada da cabine do
+CABINE SUPLEMENTAR
+                              veículo, cuja lotação, incluindo a lotação do veículo original, não seja superior a 9 (nove) ocupantes.
+CABINE TRIPLA                 Extensão da cabine com 3 (três) fileiras de assentos e espécie especial.
+                              Base tipo plataforma carga geral, de estrutura metálica, com assoalho e dispositivo de fixação, para possibilitar o transporte de carga
+CHASSI PORTA CONTÊINER
+                              geral ou de contêineres.
+COMBOIO                       Veículo de apoio utilizado em obras civis e rodoviárias destinados ao abastecimento e manutenção de veículos e equipamentos.
+COMÉRCIO                      Carrocerias destinadas ao comércio de hortigranjeiros, alimentos, etc.
+                             Veículos no qual o teto pode ser removível ou retrátil. Deste modo ele pode ser convertido entre as funções de veículo aberto e
+CONVERSÍVEL
+                             fechado por possuir as janelas laterais.
+DOLLY                        Distribuidor de peso intermediário entre dois veículos constituído de suspensão e rodas.
+                             Compartimento simples com teto rígido, destinado a cargas que requeiram proteção especial contra intempéries e influências nocivas à
+FECHADA
+                             sua perecibilidade.
+FUNERAL                      Veículo destinado ao transporte de defuntos.
+                             Veículo de carga formado por carroceria única, composto por compartimento de carga separado do habitáculo dos ocupantes por um
+FURGÃO
+                             painel divisório sendo o acesso ao compartimento de carga feito por porta lateral e/ou traseira.
+INACABADA                    Todo caminhão ou caminhonete com cabine completa que precisa de complementação por equipamento veicular para licenciamento.
+INTERCAMBIÁVEL               Carroceria similar à do veiculo motor-casa sem alterar as características originais do veículo ao qual é acoplada (Camper).
+JIPE                         Veículo utilitário com as características definidas em Portaria específica.
+LIMUSINE                     Veículo automotor com distância entre eixos e compartimento de passageiros alongados.
+                             Equipamento veicular fixo composto de instrumentos que o tornam apto a prestar serviços, realizar transportes específicos, suspender
+MECANISMO OPERACIONAL
+                             ou puxar uma carga, e é operado desde o chassi de um veículo automotor ou rebocado-base.
+NENHUMA                      Veículo em que não há a necessidade de complementação por um equipamento veicular.
+                             Compartimento aberto, de estrutura única, projetada para o transporte de cargas específicas de massas elevadas, concentradas e/ou
+PRANCHA
+                             indivisíveis.
+                             Compartimento aberto, com assoalho, de estrutura única, projetada para o transporte de cargas específicas de massas elevadas,
+PRANCHA PORTA CONTÊINER
+                             concentradas e/ou indivisíveis, e dispositivo de fixação para possibilitar o transporte de contêiner(es).
+PRANCHA PORTA CONTÊINER
+                             Compartimento aberto com grades laterais, frontais e traseiras, destinado ao transporte de cargas, adaptado com dispositivos de
+COM CONVERSÃO PARA
+                             fixação para possibilitar o transporte de contêiner(es).
+CARROCERIA ABERTA
+                        Mecanismo operacional de içamento provido de chassi mecânico e atuadores hidráulicos com autotravamento, destinado ao
+ROLL-ON ROLL-OFF
+                        carregamento, descarregamento e basculamento de equipamento veicular.
+SIDECAR                 Dispositivo de uma única roda preso ao lado de uma motocicleta.
+SILO                    Compartimento fechado destinado ao transporte de materiais pulverulentos ou grãos.
+SOM                     Veículo dotado de sistema de som para divulgação e uso publicitário.
+TANQUE                  Compartimento fechado, específico para o transporte de líquidos ou gases.
+TANQUE PRODUTO PERIGOSO Compartimento fechado, específico para o transporte de produtos perigosos líquidos ou gasosos.
+                        Reboque ou semirreboque tipo casa, com duas, quatro, ou seis rodas, acoplado ou adaptado à traseira de automóvel ou camionete,
+TRAILLER
+                        utilizado em geral em atividades turísticas como alojamento, ou para atividades comerciais.
+TRANSPORTE DE CILINDROS
+                        Carroceria com diversos cilindros fixados e interligados para transporte de gases.
+INTERLIGADOS
+TRANSPORTE DE ESCOLAR   Veículo de passageiros destinado ao transporte de escolares.
+TRANSPORTE DE PRESOS    Veículo de serviço para transporte de detentos.
+                        Veículo destinado ao transporte de valores e normalmente objetiva à proteção de passageiros e/ou cargas transportados através da
+TRANSPORTE DE VALORES
+                        utilização de requisitos de proteção contra armas de fogo.
+                        Compartimento aberto, em composição ou não com o dolly, projetado para o transporte de granito e outras rochas ornamentais
+TRANSPORTE GRANITO
+                        concentrado ou indivisível.
+                             Veículo de serviço de propriedade do Governo, distribuído a Organização Militar, dotado de pintura, equipamento e/ou acessório que
+TRANSPORTE MILITAR           possibilitam a sua utilização em condições especiais, em atividades táticas ou logísticas diretamente ligadas a exercícios de instrução e a
+                             operações militares.
+                             Veículo fabricado/adaptado para transporte recreativo de passageiros voltado à diversão, ao lazer, ao entretenimento em parques de
+TRANSPORTE RECREATIVO
+                             diversão e eventos.
+TRANSPORTE                   Compartimento aberto destinado ao transporte de toras, colocadas no sentido longitudinal com travessas apoiadas nas longarinas, ou
+TORAS/MADEIRA BRUTA          no sentido transversal apoiadas diretamente nas longarinas principais ou plataforma.
+                             Veículo que se destina ao transporte de pessoas e que possui, bancos com estrutura metálica, fixados na estrutura da carroceria,
+TRANSPORTE TRABALHADOR
+                             guardas altas em todo o seu perímetro e cobertura da estrutura em material de resistência adequada.
+TRIO ELÉTRICO                Veículo equipado com aparelhagem sonora e palco.
+VTAV                         Veículo de Transporte de Carga Viva
+
+
+
+                                                                        ANEXO III
+                                  CÓDIGO E DESIGNAÇÃO COMPLETA DAS CARROCERIAS NO RENAVAM
+999-Nenhuma
+101-Ambulância
+102-Basculante
+103-Blindada
+104-Bombeiro
+105-Buggy
+106-Cabine Dupla
+107-Carroceria Aberta
+108-Carroceria Fechada
+109-Chassi Porta Contêiner
+110-Conversível
+111-Funeral
+112-Furgão
+113-Jipe
+115-Limusine
+116-Mecanismo Operacional
+118-Prancha
+119-SideCar
+120-Silo
+121-Tanque
+122-Trailler
+123-Transporte de Militar
+124-Transporte de Presos
+125-Transporte Recreativo
+126-Transporte Trabalhador
+127-Prancha Porta Contêiner Conversão para Carroceria Aberta
+128-Prancha Porta Contêiner
+129-Cabine Estendida
+130-Trio Elétrico
+131-Dolly
+132-Intercambiável
+133-Roll-on Roll-off
+134-Carroceria Aberta/Cabine Dupla
+135-Carroceria Aberta/Cabine Estendida
+136-Carroceria Aberta/Cabine Suplementar
+137-Carroceria Fechada/Cabine Dupla
+138-Carroceria Fechada/Cabine Estendida
+139-Carroceria Fechada/Cabine Suplementar
+140-Carroceria Aberta/Intercambiável
+141-Cabine Dupla/Inacabada
+142-Mecanismo Operacional/Cabine Dupla
+143-Transporte Toras/Madeira Bruta
+144-Inacabada/Cabine Estendida
+145-Carroceria Aberta/Mecanismo Operacional
+146-Carroceria Fechada/Mecanismo Operacional
+147-Tanque/Mecanismo Operacional
+148-Prancha/Mecanismo Operacional
+149-Carroceria Aberta/Mecanismo Operacional/Cabine Dupla
+150-Carroceria Aberta/Mecanismo Operacional/Cabine Estendida
+151- Carroceria Aberta/Mecanismo Operacional/Cabine Suplementar
+152-Carroceria Fechada/Mecanismo Operacional/Cabine Dupla
+153-Carroceria Fechada/Mecanismo Operacional/Cabine Estendida
+154-Carroceria Fechada/Mecanismo Operacional/Cabine Suplementar
+155-Tanque/Cabine Dupla
+156-Tanque/Cabine Estendida
+157-Tanque/Cabine Suplementar
+158-Tanque/Mecanismo Operacional/Cabine Dupla
+159-Tanque/Mecanismo Operacional/Cabine Estendida
+160-Tanque/Mecanismo Operacional/Cabine Suplementar
+161-Roll-on Roll-off/Cabine Dupla
+162-Roll-on Roll-off/Cabine Estendida
+163-Roll-on Roll-off/Cabine Suplementar
+164-Basculante/Cabine Dupla
+165-Basculante/Cabine Estendida
+166-Basculante/Cabine Suplementar
+167-Prancha/Cabine Dupla
+168-Prancha/Cabine Estendida
+169-Prancha/Cabine Suplementar
+170-Prancha/Mecanismo Operacional/Cabine Dupla
+171-Prancha/Mecanismo Operacional/Cabine Estendida
+172-Prancha/Mecanismo Operacional/Cabine Suplementar
+173-Carroceria Aberta/Intercambiável/Cabine Dupla
+174-Carroceria Aberta/Intercambiável/Cabine Estendida
+175-Carroceria Aberta/Intercambiável/Cabine Suplementar
+176-Carroceria Aberta/Cabine Tripla
+177-Carroceria Fechada/Cabine Tripla
+178-Comércio
+179-Transporte Granito
+180-Silo/Basculante
+181-Basculante/Mecanismo Operacional
+182-Chassi Contêiner/Cabine Estendida
+183-Mecanismo Operacional/Cabine Estendida
+184-Silo/Cabine Estendida
+185-Contêiner/Carroceria Aberta/Cabine Estendida
+186-Prancha Contêiner/Cabine Estendida
+187-Transporte Toras/Cabine Estendida
+188-Silo/Basculante/Cabine Estendida
+189-Som
+190- Transporte de Escolares
+191-Transporte de Valores
+192-Transporte de Valores/Mecanismo Operacional
+193-Tanque Produto Perigoso
+194-Inacabada
+195- Transporte de Granito/Cabine Estendida
+196-Basculante/Mecanismo Operacional /Cabine Estendida
+197-Chassi Contêiner/ Cabine Dupla
+198-Silo/Cabine Dupla
+199-Contêiner/Carroceria Aberta/Cabine Dupla
+200-Prancha Contêiner/Cabine Dupla
+201-Transporte Toras/Cabine Dupla
+202-Transporte Granito/Cabine Dupla
+203-Silo/Basculante/Cabine Dupla
+204-Basculante/Mecanismo Operacional/Cabine Dupla
+205-Cabine Suplementar
+206-Chassi Contêiner/Cabine Suplementar
+207-Mecanismo Operacional/Cabine Suplementar
+208-Silo/Cabine Suplementar
+209-Contêiner/Carroceria Aberta/Cabine Suplementar
+210-Prancha Contêiner/Cabine Suplementar
+211-Transporte Toras/Cabine Suplementar
+212-Transporte Granito/Cabine Suplementar
+213-Silo/Basculante/Cabine Suplementar
+214-Basculante/Mecanismo Operacional/Cabine Suplementar
+215-Inacabada/Cabine Suplementar
+216-Cabine Linear
+217-Basculante/Cabine Linear
+218-Carroceria Aberta/Cabine Linear
+219-Carroceria Fechada/Cabine Linear
+220-Chassi Contêiner/Cabine Linear
+221-Mecanismo Operacional/Cabine Linear
+222-Prancha/Cabine Linear
+223-Silo/Cabine Linear
+224-Tanque/Cabine Linear
+225-Contêiner/Carroceria Aberta/Cabine Linear
+226-Prancha Contêiner/Cabine Linear
+227-Roll-on Roll-off/Cabine Linear
+228-Transporte Toras/Cabine Linear
+229- Carroceria Aberta/Intercambiável/Cabine Linear
+230-Carroceria Aberta/Mecanismo Operacional/Cabine Linear
+231-Carroceria Fechada/Mecanismo Operacional/Cabine Linear
+232-Tanque/Mecanismo Operacional/Cabine Linear
+233-Cabine Linear/Prancha/Mecanismo Operacional
+234-Transporte de Granito/Cabine Linear
+235-Silo/Basculante/Cabine Linear
+236-Basculante/Mecanismo Operacional/Cabine Linear
+237-Inacabada /Cabine Linear
+238-Cabine Tripla
+239-Mecanismo Operacional/Cabine Tripla
+240-Inacabada/Cabine Tripla
+241-Tanque Produto Perigoso/Cabine Estendida
+242-Tanque Produto Perigoso/Cabine Dupla
+243-Tanque Produto Perigoso/Cabine Suplementar
+244-Tanque Produto Perigoso/Cabine Linear
+245-Som/Cabine Dupla
+246-Tanque Produto Perigoso/Mecanismo Operacional
+247-Tanque Produto Perigoso/Mecanismo Operacional/Cabine Estendida
+248-Tanque Produto Perigoso/Mecanismo Operacional/Cabine Dupla
+249-Tanque Produto Perigoso/Mecanismo Operacional/Cabine Suplementar
+250-Tanque Produto Perigoso/Mecanismo Operacional/Cabine Linear
+251-Transporte Toras/Mecanismo Operacional
+252-Transporte Toras/Mecanismo Operacional/Cabine Estendida
+253-Transporte Toras/Mecanismo Operacional/Cabine Dupla
+254-Transporte Toras/Mecanismo Operacional/Cabine Suplementar
+255-Transporte Toras/Mecanismo Operacional/Cabine Linear
+256-Comboio
+257-VTAV
+258-VTAV/Cabine Estendida
+259-VTAV/Cabine Linear
+260-VTAV/Cabine Dupla
+261-VTAV/Cabine Tripla
+262-VTAV/Mecanismo Operacional
+263-VTAV/Cabine Estendida/Mecanismo Operacional
+264-VTAV/Cabine Linear/Mecanismo Operacional
+265-VTAV/Cabine Dupla/Mecanismo Operacional
+266-VTAV/Cabine Tripla/Mecanismo Operacional
+267-VTAV/Trailler
+268-Transporte de Cilindros Interligados
+269-Comboio/Cabine Estendida
+270-Comércio/Cabine Dupla
+271-Comércio/Cabine Estendida
+272 - Atenuador de impacto
+273 -Basculante/ Cabine Estendida Linear
+274 -Carroceria Aberta/ Cabine Estendida Linear
+275 -Carroceria Fechada/ Cabine Estendida Linear
+276 -Chassi Contêiner/ Cabine Estendida Linear
+277 -Mecanismo Operacional/ Cabine Estendida Linear
+278 -Prancha/Cabine Estendida Linear
+279 -Silo/Cabine Estendida Linear
+280 -Tanque/Cabine Estendida Linear
+281 -Conteiner/Carroceria Aberta/ Cabine Estendida Linear
+282 -Prancha Contêiner/Cabine Estendida Linear
+283 -Roll-on Roll-off / Cabine Estendida Linear
+284 -Transporte Toras/Cabine Estendida Linear
+285 -Carroceria Aberta/ Intercambiável/ Cabine Estendida Linear
+286 -Carroceria Aberta /Mecanismo Operacional/ Cabine Estendida Linear
+287 -Carroceria Fechada/ Mecanismo Operacional/ Cabine Estendida Linear
+288 -Tanque/ Mecanismo Operacional/ Cabine Estendida Linear
+289 -Prancha/ Mecanismo Operacional/ Cabine Estendida Linear
+290 -Transp de Granito/ Cabine Estendida Linear
+291 -Silo/ Basculante/ Cabine Estendida Linear
+292 -Basculante/Mecanismo Operacional/Cab. Estendida Linear
+293 -Tanque Produto Perigoso/ Cabine Estendida Linear
+294 -Tanque Produto Perigoso/Mecanismo Operacional/Cabine Estendida Linear
+295 -Cabine Estendida Linear
+296 -Transporte Toras/ Mec Operac/ Cabine Estendida Linear
+297 -Comboio/Cabine Dupla
+298 -Comboio/Cabine Suplementar
+299 -Comboio/Cabine Linear
+300 -Comboio/Cabine Estendida Linear
+301 - VTAV/Cabine Estendida Linear
+302 - VTAV/Cabine Estendida Linear/Mecanismo Operacional
+303 - Inacabada /Cabine Estendida Linear
+304 - Comércio/ Cabine Linear
+305 - Comércio/ Cabine Estendida Linear
+306 - Mecanismo Operacional/ Roll-on Roll-off
+                                                                      ANEXO IV
+                         MODIFICAÇÕES PERMITIDAS EM VEÍCULOS SUJEITAS A HOMOLOGAÇÃO COMPULSÓRIA
+                     TRANSFORMAÇÃO                                            APLICAÇÃO                                   NOVA CLASSIFICAÇÃO
+                                                          Motocicleta, Triciclo, Automóvel, Reboque,        Tipo: O MESMO
+   Ambulância
+01                                                        Semirreboque, Caminhonete, Camioneta, Caminhão,   Espécie: A MESMA
+   (com alteração de estrutura)
+                                                          Utilitário, Micro-ônibus e Ônibus                 Carroçaria: A MESMA
+                                                                                                            Tipo: ÔNIBUS
+     Aumento da lotação com número final de assentos >20
+02                                                       Micro-ônibus                                       Espécie: A MESMA
+     (excluindo-se o do motorista)
+                                                                                                            Carroçaria: A MESMA
+   Aumento da lotação com número final de assentos >10                                                      Tipo: MICRO-ÔNIBUS
+03 e <20                                               Automóvel, Caminhonete, Camioneta e Utilitário       Espécie: PASSAGEIRO ou ESPECIAL
+   (excluindo-se o do motorista)                                                                            Carroçaria: Conforme Anexo I
+                                                                                                            Tipo: O MESMO
+                                                                                                            Espécie: A MESMA
+04 Aumento de potência/cilindrada (acima de 10%)          Automóvel, Caminhonete, Camioneta e Utilitário    TRAÇÃO: Elétrica potência em kw.
+                                                                                                            Automotor potência em CV.
+                                                                                                            Carroçaria: A MESMA
+                                                                                                            A) Se a lotação < 10
+                                                                                                            Tipo: CAMIONETA
+                                                                                                            Espécie: PASSAGEIRO
+                                                                                                            Carroçaria: NENHUMA
+                                                                                                            B) Se a lotação > 10
+   Aumento do nº de assentos e retirada da divisória do                                                     Tipo: MICRO-ÔNIBUS
+05 compartimento para tipo de carroceria furgão           Caminhonete e Caminhão                            Espécie: PASSAGEIRO
+   (MONOVOLUME)                                                                                             Carroçaria: NENHUMA
+                                                                                                            C) Se o PBT > 3500 kg e a lotação < 10
+                                                                                                            Tipo: CAMINHÃO
+                                                                                                            Espécie: ESPECIAL
+                                                                                                            Carroçaria: CARROCERIA FECHADA/ CABINE
+                                                                                                            DUPLA
+                                                                                                            Tipo: O MESMO
+06 Buggy                                                  Automóvel                                         Espécie: PASSAGEIRO
+                                                                                                            Carroçaria: BUGGY
+07 Caminhão-trator                                        Caminhão                                          Tipo: CAMINHÃO-TRATOR
+                                                                                                            Espécie: TRAÇÃO
+                                                                                                            Carroçaria: NENHUMA
+                                                                                                            Tipo: CAMINHÃO
+08 Caminhão                                               Caminhão-trator                                   Espécie: CARGA ou ESPECIAL
+                                                                                                            Carroçaria: Conforme Anexo I
+                                                                                                            Tipo: O MESMO
+09 Conversível                                            Automóvel                                         Espécie: PASSAGEIRO
+                                                                                                            Carroçaria: CONVERSÍVEL
+   Diminuição da lotação com a finalidade de transporte                                                     Tipo: CAMIONETA
+10 de CARGA no mesmo compartimento dos                    Micro-ônibus                                      Espécie: MISTO
+   PASSAGEIROS                                                                                              Carroçaria: A MESMA
+                                                                                                            Tipo: O MESMO
+11 Inclusão de Cabine Estendida, Dupla ou Tripla          Caminhonete, Caminhão e Caminhão-trator           Espécie: Conforme Anexo I
+                                                                                                            Carroçaria: Conforme Anexo I
+                                                                                                            Tipo: O MESMO
+12 Inclusão de rótula e terceiro eixo (articulação)       Ônibus                                            Espécie: A MESMA
+                                                                                                            Carroçaria: A MESMA
+                                                                                                            Tipo: O MESMO
+                                                          Automóvel, Caminhonete, Camioneta, Utilitário e
+13 Limusine                                                                                                 Espécie: ESPECIAL
+                                                          Caminhão
+                                                                                                            Carroçaria: LIMUSINE
+                                                                                                            Tipo: MOTOR-CASA
+                                                          Caminhonete, Camioneta, Utilitário, Caminhão,
+14 Motor-casa para uso turístico, moradia ou escritório                                                     Espécie: ESPECIAL
+                                                          Micro-ônibus e Ônibus
+                                                                                                            Carroçaria: FECHADA
+                                                                                                            Tipo: TRATOR DE RODAS
+15 Trator de Rodas                                        Caminhão                                          Espécie: TRAÇÃO
+                                                                                                            Carroçaria: NENHUMA
+                                                                                                            Tipo: TRICICLO
+                                                                                                            Espécie: CARGA
+16 Triciclo                                               Motocicleta e Motoneta                            Carroçaria: Conforme Anexo I
+                                                                                                            Espécie: PASSAGEIRO
+                                                                                                            Carroçaria: Conforme Anexo I
+                                                                                                            Tipo: O MESMO
+17 Trio Elétrico                                          Caminhonete, Caminhão, Reboque e Semirreboques    Espécie: ESPECIAL
+                                                                                                            Carroçaria: TRIO ELÉTRICO
+                                                                                                               Tipo: O MESMO
+18 Troca de Carroçaria para transporte de PASSAGEIROS      Reboques e Semirreboques                            Espécie: PASSAGEIRO
+                                                                                                               Carroçaria: Conforme Anexo I
+                                                                                                               Tipo: CAMIONETA
+19 Camioneta com lotação < 10                              Caminhonete                                         Espécie: MISTO
+                                                                                                               Carroçaria: NENHUMA
+                                                            Automóvel, Caminhonete, Camioneta, Utilitário,     Tipo: O MESMO
+     Instalação de sistema de tração em outro eixo, além do
+20                                                          Caminhão, Caminhão-trator,                         Espécie: A MESMA
+     original
+                                                            Micro-ônibus, Ônibus e Motor-casa                  Carroçaria: A MESMA
+                                                           Motocicleta, Triciclo, Automóvel, Caminhonete,      Tipo: O MESMO
+                                                           Camioneta, Utilitário, Caminhão, Caminhão-trator,   Espécie: ESPECIAL
+21 Bombeiro
+                                                           Micro-ônibus e Ônibus
+                                                           Reboque e Semirreboque                              Carroçaria: BOMBEIRO
+                                                                                                               Tipo: O MESMO
+                                                           Caminhonete, Caminhão, Caminhão-trator, Micro-
+22 Transporte de Valores                                                                                       Espécie: ESPECIAL
+                                                           ônibus, Ônibus, Reboque e Semirreboque
+                                                                                                               Carroçaria: TRANSPORTE DE VALORES
+                                                                                                               Tipo: O MESMO
+23 Inclusão de ROPS                                        Caminhonete e Caminhão                              Espécie: A MESMA
+                                                                                                               Carroçaria: A MESMA
+   Transporte Funerário                                    Automóvel, Caminhonete, Camioneta, Caminhão,        Tipo: O MESMO
+24 (com modificação de entre-eixos e/ou balanço            Micro-ônibus, Ônibus,                               Espécie: ESPECIAL
+   traseiro)                                               Reboque e Semirreboque                              Carroçaria: FUNERAL
+                                                                                                               Tipo: CAMINHONETE
+     Retirada de banco traseiro de veículo mono ou dois
+25                                                         Automóvel e Camioneta                               Espécie: CARGA
+     volumes e inclusão de parede divisória
+                                                                                                               Carroçaria: FURGÃO
+                                                                                                               Tipo: O MESMO
+                                                           Automóvel, Caminhonete, Camioneta, Utilitário,
+26 Diminuição da lotação com                                                                                   Espécie: A MESMA
+                                                           Micro-ônibus e Ônibus
+                                                                                                               Carroçaria: A MESMA
+                                                                                                               Tipo: O MESMO
+                                                           Automóvel, Caminhonete, Camioneta, Utilitário,      Espécie: A MESMA
+27 Alteração de forma de tração                            Caminhão,                                           TRAÇÃO: Elétrica potência em kw.
+                                                           Micro-ônibus e Ônibus                               Automotor potência em CV.
+                                                                                                               Carroçaria: A MESMA
+                                                           Caminhonete, Camioneta, Caminhão,                   A) Se a lotação < 10
+28
+                                                           Micro-ônibus e Ônibus                               Tipo: CAMIONETA
+                                                                                                              Espécie: MISTO
+                                                                                                              Carroçaria: TRANSPORTE DE ESCOLARES
+                                                                                                              B) Se a lotação > 10 e < 20 (excluindo-se o
+                                                                                                              motorista)
+                                                                                                              Tipo: MICRO-ÔNIBUS
+     Aumento de lotação ou rearranjo de layout interno,                                                       Espécie: PASSAGEIRO
+     com ou sem retirada de parede divisória, para fins de
+     transporte de escolares                                                                                  Carroçaria: TRANSPORTE DE ESCOLARES
+                                                                                                              C) Se lotação > 20
+                                                                                                              (excluindo-se o motorista)
+                                                                                                              Tipo: ÔNIBUS
+                                                                                                              Espécie: PASSAGEIRO
+                                                                                                              Carroçaria: TRANSPORTE DE ESCOLARES
+                                                             Automóvel, Caminhonete, Camioneta, Utilitário,   Tipo: O MESMO
+     Para comércio, com alteração das características
+29                                                           Caminhão,                                        Espécie: ESPECIAL
+     externas
+                                                             Micro-ônibus e Ônibus                            Carroçaria: COMÉRCIO
+                                                                                                              Tipo: O MESMO
+                                                                                                              Espécie: PASSAGEIRO
+                                                             Reboques, Semirreboques,                         (Para Reboque e Semirreboque)
+30 Transporte militar
+                                                             Caminhonete e Caminhão                           Espécie: ESPECIAL
+                                                                                                              (Para Caminhonete e Caminhão)
+                                                                                                              Carroçaria: TRANSPORTE MILITAR
+                                                                                                              Tipo: O MESMO
+                                                             Automóvel, Caminhonete, Camioneta, Utilitário,   Espécie: PASSAGEIRO
+                                                             Caminhão,                                        (Para Reboque e Semirreboque)
+31 Transporte de presos
+                                                             Micro-ônibus, Ônibus,                            Espécie: ESPECIAL
+                                                             Reboque e Semirreboque                           (Para os demais)
+                                                                                                              Carroçaria: TRANSPORTE DE PRESOS
+                                                                                                              Tipo: O MESMO
+   Acessibilidade para transporte de portadores de                                                            Espécie: A MESMA
+                                                             Automóvel, Camioneta,
+   necessidades especiais, em que haja alteração da
+32                                                           Utilitário,                                      Carroçaria: A MESMA
+   estrutura do veículo e/ou alteração/reposicionamento
+                                                             Micro-ônibus e Ônibus,                           Na OBS. do CRV/CRLV
+   dos componentes do sistema de segurança do veículo.
+                                                                                                              “veículo com acessibilidade”
+                                                                                                              Tipo: O MESMO
+     Para condução por pessoas portadoras de
+33                                                           Todos os veículos automotores                    Espécie: A MESMA
+     necessidades especiais, em que haja alteração da
+                                                                                                              Carroçaria: A MESMA
+    estrutura do veículo e/ou alteração/reposicionamento                                                     Na OBS. do CRV/CRLV
+    dos componentes do sistema de segurança do veículo.                                                      “veículo para condução por pessoas portadoras
+                                                                                                             de necessidades especiais”
+                                                                                                             Tipo: O MESMO
+   Alteração no chassi, sem aumento da capacidade de                                                         Espécie: A MESMA
+34 ocupantes (alongamento, encurtamento, mudança de            Motocicleta e Motoneta                        Carroçaria: A MESMA
+   geometria e alteração nos pontos de solda)                                                                Na OBS. do CRV/CRLV
+                                                                                                             “veículo com chassi transformado”
+                                                                                                             Tipo: O MESMO
+                                                                                                             Espécie A MESMA
+35 Instalação de Eixo Elétrico Auxiliar                        Semirreboque                                  Carroçaria: A MESMA
+                                                                                                             Na OBS. do CRV/CRLV
+                                                                                                             “veículo com eixo elétrico auxiliar”
+
+
+
+                                                                            ANEXO V
+                       MODIFICAÇÕES PERMITIDAS EM VEÍCULOS NÃO SUJEITAS A HOMOLOGAÇÃO COMPULSÓRIA
+             MODIFICAÇÃO                        APLICAÇÃO                            EXIGÊNCIA            CLASSIFICAÇÃO DO VEÍCULO APÓS MODIFICAÇÃO
+  Acessibilidade para transporte de                                                                     Tipo: O MESMO
+  portadores de necessidades                                                                            Espécie: A MESMA
+  especiais, sem que haja alteração                                                                     Carroceria: A MESMA
+                                          Automóvel, Camioneta,
+  da estrutura do veículo e/ou
+1                                         Utilitário, Micro-ônibus   CSV e Normas da ABNT aplicáveis.
+  alteração/reposicionamento dos
+                                          e Ônibus.
+  componentes do sistema de                                                                             Nas OBS. do CRV/CRLV ‘veículo com acessibilidade’.
+  segurança do veículo. (Observação
+  1)
+  Retirada de componentes e                                                                             Tipo: O MESMO
+  dispositivos de acessibilidade para                                                                   Espécie: A MESMA
+  transporte de portadores de                                                                           Carroceria: A MESMA
+  necessidades especiais, sem que         Automóvel, Camioneta,
+2 haja alteração da estrutura do          Utilitário, Micro-ônibus   CSV
+  veículo e/ou                            e Ônibus.                                                     Retirar da OBS. do CRV/CRLV ‘veículo com
+  alteração/reposicionamento dos                                                                        acessibilidade’.
+  componentes do sistema de
+  segurança do veículo.
+                                          Caminhão, Caminhão-                                           Tipo: O MESMO
+3   Alteração de potência/cilindrada.     trator, Micro-ônibus e     CSV                                Espécie: A MESMA
+                                          Ônibus.                                                       Carroçaria: A MESMA
+    Alteração de potência/cilindrada.                                                                Tipo: O MESMO
+                                        Automóvel, Camioneta,
+    Qualquer diminuição ou qualquer                                                                  Espécie: A MESMA
+4                                       Caminhonete e               CSV
+    aumento até 10% superior ao
+                                        Utilitário.                                                  Carroçaria: A MESMA
+    original
+                                        Automóvel, Camioneta,                                        Tipo: O MESMO
+    Diminuição da lotação sem
+5                                       Caminhonete, Utilitário,    CSV                              Espécie: A MESMA
+    rearranjo de layout interno
+                                        Ônibus e Micro-ônibus.                                       Carroçaria: A MESMA
+                                        Automóvel, Camioneta,                                        Tipo: O MESMO
+                                        Caminhonete,                                                 Espécie: A MESMA
+                                        Caminhão, Caminhão-                                          Carroceria: A MESMA
+                                        trator, Reboque,
+6   Inclusão de blindagem                                           CSV
+                                        Semirreboque, Ônibus,
+                                        Micro-ônibus, Utilitário,                                    Nas OBS. do CRV/CRLV ‘veículo blindado’.
+                                        Motor-casa e
+                                        Quadriciclo.
+                                        Automóvel, Camioneta,                                        Tipo: O MESMO
+                                        Caminhonete,                                                 Espécie: A MESMA
+                                        Caminhão, Caminhão-                                          Carroceria: A MESMA
+    Retirada de Blindagem (sem          trator, Reboque,
+7                                                                   CSV
+    alteração estrutural)               Semirreboque, Ônibus,
+                                        Micro-ônibus, Utilitário,                                    Retirar da OBS. do CRV/CRLV ‘veículo blindado’.
+                                        Motor-casa e
+                                        Quadriciclo.
+                                        Ciclomotor, Motoneta,                                        Tipo: O MESMO
+                                        Motocicleta, Triciclo,                                       Espécie: A MESMA
+                                        Quadriciclo, Automóvel,
+                                        Camioneta,
+    Alteração de Combustível (exceto
+8                                       Caminhonete,                CSV e art. 7º desta Resolução.
+    inclusão ou exclusão de GNV)
+                                        Caminhão, Caminhão-                                          Carroçaria: A MESMA
+                                        trator, Ônibus, Micro-
+                                        ônibus, Utilitário e
+                                        Motor-casa
+                                        Automóvel, Camioneta,                                        Tipo: O MESMO
+                                        Caminhonete,                                                 Espécie: A MESMA
+                                        Caminhão, Caminhão-                                          Carroceria: A MESMA
+    Alteração dos componentes do
+9                                       trator, Reboque,            CSV e art. 8º desta Resolução.
+    Sistema de suspensão
+                                        Semirreboque, Ônibus,                                        Nos veículos com PBT até 3.500 kg na OBS. do
+                                        Micro-ônibus, Utilitário                                     CRV/CRLV constar nova altura conforme Artigo 8º.
+                                        e Motor-casa
+                                        Automóvel, Camioneta,                                        Tipo: O MESMO
+10 Inclusão de sistema GNV                                          CSV e art. 9º desta Resolução.
+                                        Caminhonete,                                                 Espécie: A MESMA
+                                          Caminhão, Caminhão-
+                                          trator, Ônibus, Micro-
+                                          ônibus, Utilitário,                                              Carroçaria: A MESMA
+                                          Motor-casa e
+                                          Quadriciclo.
+                                          Automóvel, Camioneta,                                            Tipo: O MESMO
+                                          Caminhonete,                                                     Espécie: A MESMA
+                                          Caminhão, Caminhão-
+11 Retirada de sistema GNV                trator, Ônibus, Micro-   CSV
+                                          ônibus, Utilitário,                                              Carroçaria: A MESMA
+                                          Motor-casa e
+                                          Quadriciclo.
+                                                                                                           Tipo: O MESMO
+12 Cor                                    Todos os veículos        arts. 3º e 14 desta Resolução.          Espécie: A MESMA
+                                                                                                           Carroçaria: A MESMA
+                                                                                                           Tipo: O MESMO
+13 Espécie para COLEÇÃO                   Todos os veículos        COVC                                    Espécie: COLEÇÃO
+                                                                                                           Carroçaria: A MESMA
+                                                                                                           Tipo: O MESMO
+14 Espécie para COMPETIÇÃO                Todos os veículos        art. 3º desta Resolução.                Espécie: COMPETIÇÃO
+                                                                                                           Carroçaria: A MESMA
+                                                                                                           Tipo: O MESMO
+                                          Caminhonete,
+     Troca de carroceria Trio Elétrico                                                                     Espécie: CARGA
+15                                        Caminhão, Reboque e      CSV e art. 15 desta Resolução.
+     para transporte de carga                                                                              Carroçaria: conforme as carrocerias de carga do
+                                          Semirreboque.
+                                                                                                           Anexo I.
+   Inclusão de carroceria comércio                                                                         Tipo: O MESMO
+   para uso diverso com ou sem            Automóvel, Caminhão,                                             Espécie: ESPECIAL
+   diminuição de lugares, sem que         Camioneta,               CSV e art. 15 desta Resolução, quando
+16
+   haja alteração da estrutura e/ou       Caminhonete, Utilitário, aplicável.
+   sistemas de segurança originais do     Micro-ônibus e Ônibus                                            Carroçaria: COMÉRCIO
+   veículo. (Observação 2)
+   Inclusão de dispositivo para                                                                            Tipo: O MESMO
+                                                                   Atender Regulamentação específica e
+17 transporte de carga, para fins de      Motoneta e Motocicleta                                           Espécie: CARGA
+                                                                   art. 139-A do CTB.
+   transporte remunerado de carga.                                                                         Carroçaria: NENHUMA
+                                                                                                           Tipo: O MESMO
+     Exclusão de dispositivo para         Motoneta e
+18                                                                 art. 4º desta Resolução.                Espécie: PASSAGEIRO
+     transporte de carga                  Motocicleta
+                                                                                                           Carroçaria: NENHUMA
+     Exclusão de rótula e terceiro-eixo                                                                    Tipo: O MESMO
+19                                        Ônibus                   CSV
+     (articulação)                                                                                         Espécie: A MESMA
+                                                                                                   Carroçaria: A MESMA
+                                                                                                   Tipo: O MESMO
+                                          Caminhão, Caminhão-                                      Espécie: ESPECIAL
+20 Inclusão de CABINE SUPLEMENTAR                                 CSV e art. 15 desta Resolução.
+                                          trator e Caminhonete                                     Carroçaria: conforme Anexo I que possuir cabine
+                                                                                                   suplementar
+                                                                                                   Tipo: O MESMO
+     Retirada de CABINE                   Caminhão, Caminhão-                                      Espécie: CARGA
+21                                                                CSV
+     SUPLEMENTAR                          trator e Caminhonete                                     Carroçaria: conforme as carrocerias de carga do
+                                                                                                   Anexo I.
+                                                                                                   Tipo: O MESMO
+     Inclusão de carroceria               Caminhonete e                                            Espécie: A MESMA
+22                                                                CSV e art. 15 desta Resolução.
+     INTERCAMBIÁVEL ("camper")            Caminhão                                                 Carroçaria: conforme Anexo I que possuir carroceria
+                                                                                                   intercambiável
+                                                                                                   Tipo: O MESMO
+     Retirada da carroceria               Caminhonete e
+23                                                                CSV                              Espécie: A MESMA
+     INTERCAMBIÁVEL ("camper")            Caminhão
+                                                                                                   Carroçaria: conforme Anexo I
+   Inclusão de mecanismo                  Caminhonete,                                             Tipo: O MESMO
+   operacional que não constitua a        Caminhão, Caminhão-                                      Espécie: A MESMA
+24                                                                CSV
+   própria carroceria do veículo.         trator, Reboque e
+   (Observação 3)                         Semirreboque                                             Carroçaria: conforme Anexo I
+                                          Caminhonete,                                             Tipo: O MESMO
+   Retirada de mecanismo
+                                          Caminhão, Caminhão-                                      Espécie: A MESMA
+25 operacional que não constitua a                                CSV
+                                          trator, Reboque e
+   própria carroceria do veículo.                                                                  Carroçaria: conforme Anexo I
+                                          Semirreboque
+                                          Todos os veículos                                        Tipo: O MESMO
+                                          automotores,                                             Espécie: A MESMA
+     Inclusão/Retirada de película não-
+26                                        exceto Ciclomotor,      Regulamentação específica.
+     refletiva
+                                          Motoneta, Motocicleta                                    Carroçaria: A MESMA
+                                          e Chassi plataforma
+   Inclusão, substituição ou retirada                                                              Tipo: O MESMO
+   de tanque suplementar e/ou                                                                      Espécie: A MESMA
+                                          Caminhão e Caminhão-
+27 tanque adicional para líquidos e                               CSV
+                                          trator
+   fluídos não combustíveis                                                                        Carroçaria: A MESMA
+   (Observação 9)
+   Inclusão, substituição ou retirada                                                              Tipo: O MESMO
+   de tanque suplementar e/ou                                                                      Espécie: A MESMA
+                                          Reboque e
+28 tanque adicional para alimentação                              CSV
+                                          Semirreboque
+   do sistema de refrigeração ou para                                                              Carroçaria: A MESMA
+   líquidos e fluídos não combustíveis
+29                                        Motocicleta             CSV e art. 15 desta Resolução.   Tipo: O MESMO
+     Inclusão de Sidecar para                                                                       Espécie: CARGA ou PASSAGEIRO
+     transporte de pessoas ou carga                                                                 Carroçaria: SIDECAR
+                                                                                                    Tipo: O MESMO
+     Retirada de Sidecar para
+30                                     Motocicleta               CSV                                Espécie: CARGA ou PASSAGEIRO
+     transporte de pessoas ou carga
+                                                                                                    Carroçaria: NENHUMA
+                                       Triciclo, Quadriciclo,                                       Tipo: O MESMO
+   Modificação no para-choque,
+                                       Automóvel, Ônibus,                                           Espécie: A MESMA
+   grade, capô, saias laterais e
+                                       Micro-ônibus,                                                Carroçaria: A MESMA
+   aerofólios de forma que o veículo
+31                                     Camioneta, Caminhão,      CSV
+   fique com características visuais
+                                       Caminhão-trator,                                             Na OBS. do CRV/CRLV ‘veículo modificado
+   diferentes daquelas do veículo
+                                       Caminhonete, Utilitário                                      visualmente’
+   original
+                                       e Motor-casa
+                                       Triciclo, Quadriciclo,                                       Tipo: O MESMO
+   Modificação no para-choque,         Automóvel, Ônibus,                                           Espécie: A MESMA
+   grade, capô, saias laterais e       Micro-ônibus,                                                Carroçaria: A MESMA
+32 aerofólios de forma que o veículo Camioneta, Caminhão,        CSV
+   fique com características visuais   Caminhão-trator,                                             Na OBS. do CRV/CRLV ‘veículo modificado
+   iguais daquelas do veículo original Caminhonete, Utilitário                                      visualmente’
+                                       e Motor-casa
+                                       Automóvel, Ônibus,                                           Tipo: O MESMO
+                                       Camioneta, Caminhão,                                         Espécie: A MESMA
+33 Para aprendizagem                   Caminhão-trator,          CSV
+                                       Caminhonete e                                                Carroçaria: A MESMA
+                                       Utilitário.
+                                       Automóvel, Ônibus,                                           Tipo: O MESMO
+                                       Camioneta, Caminhão,                                         Espécie: A MESMA
+   Retirada da condição para
+34                                     Caminhão-trator,          CSV
+   aprendizagem
+                                       Caminhonete e                                                Carroçaria: A MESMA
+                                       Utilitário.
+                                       Ciclomotor, Motoneta,                                        Tipo: O MESMO
+   Para condução por pessoas
+                                       Motocicleta, Triciclo,                                       Espécie: A MESMA
+   portadoras de necessidades
+                                       Quadriciclo, Automóvel,                                      Carroçaria: A MESMA
+   especiais sem que haja alteração
+                                       Camioneta,
+   da estrutura do veículo e/ou
+35                                     Caminhonete,              CSV e Normas da ABNT aplicáveis.
+   alteração/reposicionamento dos
+                                       Caminhão, Caminhão-                                          Na OBS. do CRV/CRLV ‘veículo para condução por
+   componentes do sistema de
+                                       trator, Ônibus, Micro-                                       pessoas portadoras de necessidades especiais’
+   segurança do veículo. (Observação
+                                       ônibus, Utilitário e
+   4)
+                                       Motor-casa
+   Retirada de componentes e           Ciclomotor, Motoneta,                                        Tipo: O MESMO
+36 dispositivos de acessibilidade para Motocicleta, Triciclo,    CSV                                Espécie: A MESMA
+   condutores portadores de            Quadriciclo, Automóvel,                                      Carroçaria: A MESMA
+   necessidades especiais, sem que    Camioneta,
+   haja alteração da estrutura do     Caminhonete,
+   veículo e/ou                       Caminhão, Caminhão-                                                    Retirar da OBS. do CRV/CRLV ‘veículo para condução
+   alteração/reposicionamento dos     trator, Ônibus, Micro-                                                 por pessoas portadoras de necessidades especiais’
+   componentes do sistema de          ônibus, Utilitário e
+   segurança do veículo.              Motor-casa
+                                      Caminhonete e                                                          Tipo: O MESMO
+                                      caminhão de carroceria
+                                      furgão, Automóvel,
+                                                                CSV
+   Inclusão de carroceria funeral     Camioneta, Ônibus,                                                     Espécie: ESPECIAL
+   (sem modificação de entre-eixos    Micro-ônibus e
+37 e/ou balanço traseiro e/ou         Utilitário.
+   sistemas de segurança originais do Caminhonete e
+   veículo).                          caminhão, exceto
+                                      carroceria furgão,        CSV e art. 15 desta Resolução.               Carroçaria: FUNERAL
+                                      Reboque e
+                                      Semirreboque.
+   Troca da carroceria funeral para                                                                          Tipo: O MESMO
+   outra de espécie CARGA (sem                                                                               Espécie: conforme Anexo I
+   modificação de entre-eixos e/ou     Caminhonete e
+38                                                              CSV e art. 15 desta Resolução.
+   balanço traseiro e/ou sistemas de Caminhão
+   segurança originais do veículo),                                                                          Carroçaria: conforme Anexo I
+   exceto carroceria Furgão.
+   Rebaixamento, alongamento ou                                                                              Tipo: O MESMO
+   encurtamento do chassi (exceto                                                                            Espécie: A MESMA
+                                      Caminhão e Caminhão-
+39 monobloco) com ou sem alteração                              CSV
+                                      trator
+   de entre-eixos e/ou balanço                                                                               Carroçaria: A MESMA
+   traseiro
+                                      Ciclomotor, Motoneta,                                                  Tipo: O MESMO
+                                      Motocicleta, Triciclo,                                                 Espécie: A MESMA
+                                      Quadriciclo, Automóvel,
+                                      Reboque,
+                                      Semirreboque,             CSV, inciso V e § 1º do art. 10 desta
+40 Sistema de sinalização/iluminação Camioneta,                 Resolução, Resoluções específicas do
+                                      Caminhonete,              CONTRAN.                                     Carroçaria: A MESMA
+                                      Caminhão, Caminhão-
+                                      trator, Ônibus, Micro-
+                                      ônibus, Utilitário e
+                                      Motor-casa
+                                                                                                             Tipo: O MESMO
+41 Sistema de rodas/pneus             Todos os veículos         Incisos I e II do art. 10 desta Resolução.
+                                                                                                             Espécie: A MESMA
+                                                                                                              Carroçaria: A MESMA
+                                                               CSV, Certificado de Conformidade do            Tipo: O MESMO
+   Suspensão/inclusão ou exclusão
+                                       Caminhão, Caminhão-     INMETRO (§1º do art.9º desta                   Espécie: A MESMA
+   de eixo veicular auxiliar, eixo
+42                                     trator, Ônibus, Reboque Resolução), inciso IV e VI do art. 10, art. 11 e
+   direcional ou eixo autodirecional
+                                       e Semirreboque          art. 12 desta Resolução.                         Carroçaria: A MESMA
+   (Observação 6)
+                                                                                                              Tipo: O MESMO
+   Inclusão/Troca da Carroçaria para   Triciclo, Caminhonete,
+                                                                                                              Espécie: CARGA
+43 outra, também de transporte de      Caminhão, Reboque e      CSV e art. 15 desta Resolução.
+   CARGA                               Semirreboque                                                           Carroçaria: conforme as carrocerias de carga do
+                                                                                                              Anexo I
+   Inclusão/Troca da Carroçaria para                                                                          Tipo: O MESMO
+   outra, também de espécie CARGA, Caminhonete e                                                              Espécie: ESPECIAL
+44                                                              CSV e art. 15 desta Resolução.
+   mantendo a cabine dupla, tripla,  Caminhão
+   linear ou suplementar                                                                                      Carroçaria: conforme Anexo I
+                                                                                                              Tipo: O MESMO
+   Troca de carroçaria
+45                                     Micro-ônibus e Ônibus    CSV e art. 15 desta Resolução.                Espécie: A MESMA
+   (reencarroçamento)
+                                                                                                              Carroçaria: A MESMA
+   Inclusão/Troca da Carroçaria para                                                                          Tipo: O MESMO
+                                       Caminhonete,
+   Transporte Recreativo ou                                                                                   Espécie: PASSAGEIRO ou ESPECIAL
+                                       Caminhão, Camioneta,
+46 Transporte Trabalhador ou Som, o                             CSV e art. 15 desta Resolução.
+                                       Reboque                                                                Carroçaria: TRANSPORTE RECREATIVO ou
+   qual não é requerido código de
+                                       e Semirreboque                                                         TRANSPORTE TRABALHADOR ou SOM
+   marca-modelo-versão
+   Troca da Carroçaria de Transporte                                                                          Tipo: O MESMO
+                                       Caminhonete,
+   Recreativo ou Transporte                                                                                   Espécie: conforme Anexo I
+                                       Caminhão, Camioneta,
+47 Trabalhador ou Som, para outra o                             CSV e art. 15 desta Resolução.
+                                       Reboque
+   qual não é requerido código de                                                                             Carroçaria: conforme Anexo I
+                                       e Semirreboque
+   marca-modelo-versão
+   Inclusão de mecanismo                                                                                      Tipo: O MESMO
+                                       Caminhonete,
+   operacional cujo mecanismo                                                                                 Espécie: A MESMA
+48                                     Caminhão e Caminhão-     CSV e art. 15 desta Resolução.
+   constitua a própria carroceria do                                                                          Carroçaria: conforme Anexo I que possuir mecanismo
+                                       trator
+   veículo                                                                                                    operacional
+   Retirada de mecanismo                                                                                      Tipo: O MESMO
+   operacional, cujo mecanismo                                                                                Espécie: A MESMA
+49                                     Caminhão-trator          CSV e art. 15 desta Resolução.
+   constitua a própria carroceria do
+   caminhão-trator                                                                                            Carroçaria: conforme Anexo I
+                                                                                                              Tipo: O MESMO
+                                                                CSV e art. 15 desta Resolução, para
+     Instalação ou remoção de capota                                                                          Espécie: A MESMA
+50                                     Caminhonete              instalação e no caso da carroceria resultante
+     em carroceria aberta                                                                                     Carroçaria: FECHADA se for instalação, ABERTA se for
+                                                                não ser removível.
+                                                                                                              remoção
+51 Instalação do Teto Solar                                     CSV                                           Tipo: O MESMO
+                                         Automóvel, Camioneta,                                                    Espécie: A MESMA
+                                         Utilitário, Caminhonete,                                                 Carroçaria: A MESMA
+                                         Caminhão, Caminhão-
+                                         trator                                                                   Na Obs. do CRV/CRLV constar ‘veículo com teto solar’
+                                                                                                                  Tipo: O MESMO
+                                                                                                                  Para camioneta
+   Inclusão de carroceria para                                                                                    Espécie: MISTO.
+   Transporte Escolar sem alteração      Camioneta, Ônibus e        CSV, atender legislação municipal, art. 136
+52
+   de lotação e/ou rearranjo             Micro-ônibus               do CTB e Resolução específica do CONTRAN.
+   de layout interno                                                                                              Para ônibus e micro-ônibus
+                                                                                                                  Espécie: PASSAGEIRO.
+                                                                                                                  Carroçaria: TRANSPORTE DE ESCOLAR
+   Retirada da condição de                                                                                        Tipo: O MESMO
+   Transporte Escolar sem alteração      Camioneta, Ônibus e                                                      Espécie: conforme Anexo I
+53                                                                  CSV
+   de lotação e/ou rearranjo             Micro-ônibus
+   de layout interno                                                                                              Carroçaria: conforme Anexo I
+   Inclusão de dispositivo de                                                                                     Tipo: O MESMO
+   segurança para impedir o                                                                                       Espécie: A MESMA
+                                         Caminhão e Caminhão-       CSV e Resolução nº 859/2021 e suas
+54 acionamento da tomada de força
+                                         trator                     sucedâneas.
+   involuntária para veículos com                                                                                 Carroçaria: conforme Anexo I que possuir basculante
+   carroceria basculante.
+                                                                                                                  Tipo: O MESMO
+   Para Ambulância (sem alteração
+55                                       Motocicleta e Triciclo     CSV e art. 15 desta Resolução.                Espécie: ESPECIAL
+   estrutural)
+                                                                                                                  Carroçaria: AMBULÂNCIA
+                                                                                                                  Tipo: O MESMO
+     Retirada da condição ambulância
+56                                       Motocicleta e Triciclo     CSV                                           Espécie: conforme Anexo I
+     (sem alteração estrutural)
+                                                                                                                  Carroçaria: conforme Anexo I
+   Inclusão de carroceria ambulância     Reboque,                                                                 Tipo: O MESMO
+   (sem modificação de entre-eixos       Semirreboque,                                                            Espécie: ESPECIAL
+57                                                                  CSV e art. 15 desta Resolução.
+   e/ou balanço traseiro) exceto         Caminhão e
+   carroceria Furgão. (Observação 5)     Caminhonete                                                              Carroçaria: AMBULÂNCIA
+   Troca de carroceria ambulância                                                                                 Tipo: O MESMO
+                                         Reboque,
+   para outra de espécie CARGA (sem                                                                               Espécie: CARGA
+                                         Semirreboque,
+58 modificação de entre-eixos e/ou                                  CSV e art. 15 desta Resolução.
+                                         Caminhão e
+   balanço traseiro) exceto carroceria                                                                            Carroçaria: conforme Anexo I
+                                         Caminhonete
+   Furgão. (Observação 5)
+   Retirada da condição ambulância                                                                                Tipo: O MESMO
+                                         Caminhão e
+59 para veículo furgão. (Observação                                 CSV                                           Espécie: CARGA
+                                         Caminhonete
+   5)                                                                                                             Carroçaria: FURGÃO
+     Alteração de espelhos               Motocicleta, Motoneta                                                    Tipo: O Mesmo
+60
+     retrovisores, guidão, de            e Triciclo                 CSV                                           Espécie: A Mesma
+   componentes do sistema de
+   suspensão e assento (alteração
+                                                                                          Carroceria: A Mesma
+   dos pontos de fixação
+   originais). (Observações 7 e 8)
+
+Observação 1: Enquadra-se nesta modificação a retirada de banco, inclusão de rampas de acesso ou plataformas elevatórias, dentre
+outros componentes e dispositivos, sem que haja alterações na estrutura e/ou sistemas de segurança originais do veículo.
+Observação 2: Excetuam-se desta modificação os veículos alterados para fins de escritório, tais como unidade de atendimento de
+saúde, posto policial, juizados especiais, cursos profissionalizantes, entre outros similares. Estes devem ser tratados como
+transformação em motor-casa para fins de escritório conforme esta resolução.
+Observação 3: Enquadra-se neste tipo de modificação a inclusão de dispositivos de elevação de carga (munck), plataformas
+elevatórias, entre outros. Não se considera mecanismo operacional qualquer componente que faça parte de um sistema de
+acionamento, tais como componentes de sistema hidráulico, pneumático, mecânico ou elétrico, entre outros.
+Observação 4: Enquadra-se nesta modificação o reposicionamento dos comandos do freio, acelerador, embreagem e transmissão,
+inclusão de pomo de direção no volante, prolongamento dos pedais, retiradas de bancos, inclusão de rampas de acesso ou
+plataformas elevatórias, entre outros, sem que haja alterações na estrutura do veículo ou dos componentes do sistema de
+segurança.
+Observação 5: A marca/modelo/versão do veículo será mantida.
+Observação 6: Deverá ser observado as configurações de veículos e as combinações de veículos de transporte de carga e de
+passageiros, constantes do Anexo da Portaria SENATRAN nº 268, de 14 de março de 2022, e suas sucedâneas, com seus respectivos
+limites de comprimento, PBT e PBTC, conforme Resolução CONTRAN nº 882, de 13 de dezembro de 2021, e suas sucedâneas.
+Observação 7: Quando da alteração de espelhos retrovisores deverá ser observado, os requisitos técnicos estabelecidos na
+Resolução CONTRAN nº 682, de 25 de julho de 2017, e suas sucedâneas.
+Observação 8: Quando da alteração de guidão deverá ser observado: Largura: Mínima de 600mmm e máxima de 950mmm (Figura
+1) e Altura: Máxima limitada ao ombro do condutor quando o mesmo estiver em posição de condução da motocicleta (Figura 2).
+Observação 9: Não é permitido a instalação de tanque adicional de Arla 32.
+                                                   Figura 1 – Largura do Guidão
+
+
+
+
+                                                   Figura 2 – Altura do Guidão
+
+
+
+
+Conceitos:
+Altura original do veículo: definida pelo fabricante, correspondente à distância do solo ao ponto superior extremo do veículo.
+Capota removível: aquela cuja operação de remoção e reinstalação é efetuada com facilidade, inclusive pelo próprio proprietário
+do veículo;
+Capota fixa: aquela que somente é removida e restabelecida a configuração original do veículo através de mão-de-obra especializada
+Certificado de Conformidade do Inmetro: Documento emitido por uma entidade acreditada pelo INMETRO atestando que o produto
+ou o serviço apresenta nível adequado de confiança no cumprimento de requisitos estabelecidos em norma ou regulamento técnico.
+CSV: Certificado de Segurança Veicular.
+COVC: Certificado de Originalidade de Veículo de Coleção.
+Dispositivo para transporte de carga para motonetas e motocicletas: equipamento do tipo baú ou grelha.
+
+
+                                                          ANEXO VI
+       MÉTODO DE MEDIÇÃO DA ALTURA MÍNIMA PERMITIDA PARA CIRCULAÇÃO DE VEÍCULO COM PBT DE ATÉ 3.500 KG
+
+
+
+
+                                                          ANEXO VII
+             MÉTODO DE MEDIÇÃO DO NIVELAMENTO DA LONGARINA EM VEÍCULOS COM PBT ACIMA DE 3.500 KG
+
+
+
+           O método de medição da inclinação do chassi em caminhões, reboques e semirreboques, será o mesmo podendo ser
+medido em qualquer parte do veículo, desde que a face de referência seja paralela a longarina (chassi).
+             A) EXEMPLO DE UTILIZAÇÃO DO CALÇO NA SUSPENSÃO DO VEÍCULO EM QUE A MODIFICAÇÃO É ADMISSÍVEL (X – Y <
+± 35 mm)
+
+
+
+
+             B) EXEMPLO DE UTILIZAÇÃO DO CALÇO NA SUSPENSÃO DO VEÍCULO EM QUE A MODIFICAÇÃO É INADMISSÍVEL (X – Y
+≥ ± 35 mm)
+
