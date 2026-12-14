@@ -18,13 +18,14 @@ def baixa(u):
         except Exception as e:
             log('ERRO', u, str(e)[:80]); time.sleep(6 * (t + 1))
     return None
-def acha(nomes, anos):
+ACHOU = {}
+def acha(nomes, anos, bases=None, sufs=('/@@download/file', '')):
     for y in anos:
-        for b in BASES:
+        for b in (bases or BASES):
             for nm in nomes(y):
-                for suf in ['/@@download/file', '']:
-                    u = b + nm + suf; pdf = baixa(u); time.sleep(1)
-                    if pdf: log('OK', u); return pdf
+                for suf in sufs:
+                    u = b + nm + suf; pdf = baixa(u); time.sleep(0.3)
+                    if pdf: log('OK', u); ACHOU.update(b=b, suf=suf, y=y); return pdf
     return None
 def extrai(pdf, pasta, nome):
     f = f'{pasta}/{nome}.pdf'; open(f, 'wb').write(pdf)
@@ -41,10 +42,12 @@ for item in os.environ['ALVOS'].split():
     n, y = item.split(':'); y = int(y); pasta = f'saida/{n}'; os.makedirs(pasta, exist_ok=True)
     anos = [y, y + 1, y - 1]
     pre = lambda yy: [f'Resolucao{n}{yy}.pdf', f'resolucao{n}{yy}.pdf']
-    pdf = acha(pre, anos); r = {'texto': bool(pdf), 'anexos': []}
+    ACHOU.clear(); pdf = acha(pre, anos); r = {'texto': bool(pdf), 'anexos': []}
     if pdf: extrai(pdf, pasta, 'res')
-    for nm in ['ANEXO', 'Anexo', 'ANEXOS', 'Anexos', 'ANEXOI', 'AnexoI', 'anexo', 'ANEXOII', 'AnexoII']:
-        a = acha(lambda yy: [f'Resolucao{n}{yy}{nm}.pdf', f'resolucao{n}{yy}{nm}.pdf'], [y])
-        if a: extrai(a, pasta, nm); r['anexos'].append(nm)
+    if ACHOU:
+        b, suf, yy = ACHOU['b'], ACHOU['suf'], ACHOU['y']
+        for nm in ['ANEXO', 'Anexo', 'ANEXOS', 'Anexos', 'ANEXOI', 'AnexoI', 'anexo']:
+            a = acha(lambda _: [f'Resolucao{n}{yy}{nm}.pdf', f'resolucao{n}{yy}{nm}.pdf'], [yy], [b], (suf,))
+            if a: extrai(a, pasta, nm); r['anexos'].append(nm); break
     res[n] = r; log(n, r)
 json.dump(res, open('saida/resumo.json', 'w'), indent=1)
