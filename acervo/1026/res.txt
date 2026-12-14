@@ -1,0 +1,495 @@
+                                                                                 Seção 1 - Edição Extra              ISSN 1677-7042                      Nº 120-C, terça-feira, 30 de junho de 2026
+
+            Art. 10. O impedimento à utilização do sistema de apostas aplica-se                                       XII - termo de entrega de veículo para saída de estoque: documento
+exclusivamente enquanto o número do Cadastro de Pessoas Físicas - CPF do usuário constar                  eletrônico emitido pelo Renave para indicar a saída imediata do veículo de estoque,
+na base de dados do Módulo de Impedidos do Sistema de Gestão de Apostas - SIGAP.                          informando os dados do comprador adquirente, e que somente será emitido mediante
+            Parágrafo único. O agente operador de apostas poderá reativar a conta no                      assinatura eletrônica do proprietário, nos termos de regulamentação específica.
+sistema de apostas, mediante a realização de atualização de cadastro, do usuário cujo                                 CAPÍTULO II
+número do Cadastro de Pessoas Físicas CPF deixar de constar da base de dados do Módulo
+de Impedidos de que trata esta Instrução Normativa, desde que não haja outro                                          DAS COMPETÊNCIAS
+impedimento legal.                                                                                                    Art. 3º Compete ao órgão máximo executivo de trânsito da União:
+            Art. 11. É vedada a realização de consultas ou o tratamento dos dados do                                  I - organizar, coordenar e manter o Renave, supervisionando, auditando e
+Módulo de Impedidos do Sistema de Gestão de Apostas - SIGAP para finalidade diversa                       assegurando sua adequada gestão e regular utilização;
+desta Instrução Normativa e de outras normas editadas pela Secretaria de Prêmios e                                    II - desenvolver e padronizar os procedimentos operacionais do Renave,
+Apostas.                                                                                                  inclusive estabelecendo os requisitos técnicos e de segurança da informação;
+            Art. 12. Os agentes operadores de apostas devem informar por meio do                                      III - definir as atribuições operacionais dos órgãos e das entidades públicas
+Sistema de Gestão de Apostas - SIGAP, com o status de "Impedido - Renegociação FIES",                     e privadas integrados ao Renave, bem como seus perfis de acesso ao sistema
+o número do Cadastro de Pessoas Físicas - CPF dos usuários impedidos de se cadastrar ou                   eletrônico;
+usar os sistemas de apostas, na forma do modelo divulgado no endereço eletrônico
+https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-                                           IV - estabelecer os critérios e as especificações técnicas para a comunicação
+apostas/sistema-de-gestao-de-apostas-sigap, no prazo máximo de quinze dias, após                          entre o Renave e os sistemas dos órgãos ou entidades executivos de trânsito dos
+atualização do modelo de dados com a inclusão desta funcionalidade, que será                              Estados e do Distrito Federal, os sistemas de integração utilizados pelas integradoras, os
+comunicada pela Secretaria de Prêmios e Apostas.                                                          sistemas de registro operados por entidades registradoras e os demais sistemas de
+            Parágrafo único. Enquanto houver na conta transacional recursos do usuário                    órgãos ou entidades públicas ou privadas utilizados, direta ou indiretamente, no
+identificado como pessoa beneficiária da renegociação de dívida junto ao Fundo de                         controle, supervisão e operação da comercialização de veículos;
+Financiamento ao Estudante do Ensino Superior - FIES de que trata esta Instrução                                      V - analisar e autorizar a adesão dos estabelecimentos ao Renave;
+Normativa, o agente operador de apostas deverá manter o status "Suspensão -                                           VI - analisar e autorizar as integradoras a operar no Renave, homologando
+Renegociação FIES" registrado no Sistema de Gestão de Apostas - SIGAP, e informar à                       seus respectivos sistemas de integração;
+Secretaria de Prêmios e Apostas, na forma do caput.
+            Art. 13. Os agentes operadores de apostas devem implementar os                                            VII - supervisionar e fiscalizar as atividades das integradoras relacionadas ao
+procedimentos previstos nesta Instrução Normativa no prazo de até dez dias, contado de                    Renave, aplicando as sanções cabíveis em caso de descumprimento do disposto nesta
+sua publicação.                                                                                           Resolução;
+            Art. 14. No prazo de até quinze dias contado da data de publicação desta                                  VIII - organizar, manter e disponibilizar o sistema Credencia, conforme
+Instrução Normativa, os agentes operadores de apostas devem realizar consulta ao Módulo                   diretrizes e procedimentos estabelecidos pelo órgão máximo executivo de trânsito da
+de Impedidos do Sistema de Gestão de Apostas - SIGAP de todos os números de Cadastro                      União;
+de Pessoas Físicas - CPF cadastrados em seus sistemas de apostas, para verificar se algum                             IX - desenvolver, implementar e manter as críticas sistêmicas e os
+usuário consta na base de dados de pessoa beneficiária da renegociação de dívida perante                  mecanismos de controle no âmbito do Renavam, com vistas a garantir a lisura e a
+o Fundo de Financiamento ao Estudante do Ensino Superior - FIES.                                          conformidade dos processos relacionados ao Renave;
+            Parágrafo único. Caso a consulta retorne a informação "Impedido -
+Renegociação FIES", o agente operador de apostas deverá suspender a conta do usuário,                                 X - estabelecer os requisitos, as especificações técnicas e os procedimentos
+na forma do art. 7º.                                                                                      relacionados à identificação prévia de entrada do veículo no estoque do
+            Art. 15. O descumprimento dos deveres previstos nesta Instrução Normativa                     estabelecimento;
+acarretará a aplicação da Portaria SPA/MF nº 1.225, de 31 de julho de 2024, e da Portaria                             XI - estabelecer os procedimentos e as especificações técnicas
+SPA/MF nº 1.233, de 31 de julho de 2024, no que couber, nos termos dos arts. 41 e 42                      complementares necessárias ao cumprimento desta Resolução;
+da Lei nº 14.790, de 29 de dezembro de 2023.                                                                          XII - estabelecer os valores de preço público a serem observados pelas
+            Art. 16. Esta Instrução Normativa entra em vigor na data de sua publicação.                   integradoras autorizadas para a prestação de serviços relacionados ao Renave; e
+                                                                                                                      XIII - tratar os casos omissos relacionados às atividades de que trata o art.
+                                                        DANIELE CORREA CARDOSO                            330 do Código de Trânsito Brasileiro.
+                                                                                                                      Art. 4º Compete aos órgãos e entidades executivos de trânsito dos Estados
+                            Ministério dos Transportes                                                    e do Distrito Federal:
+                                                                                                                      I - desenvolver, padronizar, autorizar e supervisionar os procedimentos
+                       CONSELHO NACIONAL DE TRÂNSITO                                                      operacionais necessários ao cumprimento desta Resolução no âmbito de sua
+                                                                                                          circunscrição e de suas competências, inclusive quanto à interoperabilidade e atuação
+             RESOLUÇÃO CONTRAN Nº 1.026, DE 26 DE JUNHO DE 2026                                           das integradoras previamente autorizadas pelo órgão máximo executivo de trânsito da
+                                                                                                          União, observadas as diretrizes, os requisitos técnicos e os padrões nacionais de
+                                             Institui o Registro Nacional de Veículos em Estoque -        interoperabilidade, governança e acesso ao sistema por ele estabelecidos;
+                                             Renave e altera a Resolução Contran nº 807, de 2020.                     II - fiscalizar os estabelecimentos e aplicar a multa prevista no art. 330, § 5º,
+                                                                                                          do Código de Trânsito Brasileiro, nos casos de descumprimento desta Resolução,
+            O CONSELHO NACIONAL DE TRÂNSITO - CONTRAN, no uso das competências                            independentemente das demais cominações legais cabíveis;
+que lhe conferem o art. 12, incisos I, II e VII, e o art. 330, § 6º, da Lei nº 9.503, de                              III - fiscalizar as atividades das integradoras relacionadas ao Renave
+23 de setembro de 1997, e com base no que consta nos autos do Processo                                    autorizadas a operarem no âmbito de sua circunscrição, em estreita articulação e
+Administrativo nº 80000.022551/2015-58, resolve:                                                          coordenação com o órgão máximo executivo de trânsito da União;
+            CAPÍTULO I                                                                                                IV - observar e implementar as diretrizes e os procedimentos estabelecidos
+            DISPOSIÇÕES PRELIMINARES                                                                      pelo órgão máximo executivo de trânsito da União na execução do Renave; e
+            Art. 1º Esta Resolução institui o Registro Nacional de Veículos em Estoque -
+  Renave, sistema eletrônico cuja finalidade é registrar as movimentações de entrada e                                V - aprovar os modelos de livros de registro físicos de movimento de entrada
+saída de veículos, novos ou usados, bem como o uso de placas de experiência, pelos                        e saída de veículos e de uso de placas de experiência apresentados pelos
+estabelecimentos de que trata o art. 330 da Lei nº 9.503, de 23 de setembro de 1997                       estabelecimentos localizados no âmbito de sua circunscrição, em conformidade com o
+- Código de Trânsito Brasileiro, com o objetivo de conferir maior celeridade, eficiência,                 disposto no art. 330 do Código de Trânsito Brasileiro.
+padronização e integridade aos processos de comercialização de veículos.                                              Art. 5º Compete ao estabelecimento:
+            § 1º O Renave é o único meio eletrônico admitido para realizar a                                          I - solicitar a adesão ao Renave, por meio do cadastramento da solicitação
+escrituração eletrônica de entrada e saída de veículos, novos ou usados, substituindo os                  no sistema Credencia;
+livros de registros físicos, conforme disposto no art. 330, § 6º, do Código de Trânsito                               II - informar ao órgão máximo executivo de trânsito da União o sistema de
+Brasileiro.                                                                                               integração escolhido para comunicação com o Renave;
+            § 2º Não constituem escopo do Renave a efetivação da transferência de                                     III - registrar todas as operações de entrada, saída, transferência entre
+propriedade do veículo de que trata o art. 123, inciso I, do Código de Trânsito                           estabelecimentos e consignação de veículos destinados à comercialização no Renave,
+Brasileiro, incluindo a formalização do contrato de compra e venda, a coleta de                           por meio de integradora autorizada pelo órgão máximo executivo de trânsito da
+assinaturas eletrônicas, bem como os procedimentos de apontamento, registro de                            União;
+contrato e constituição de gravame relacionados às garantias de alienação fiduciária, os                              IV - observar e implementar as diretrizes e procedimentos estabelecidos pelo
+quais observarão o disposto em regulamentação específica.                                                 órgão máximo executivo de trânsito da União e pelos órgãos ou entidades executivos de
+            § 3º O Renave será organizado e mantido pelo órgão máximo executivo de                        trânsito dos Estados e do Distrito Federal;
+trânsito da União, e constitui subsistema informatizado do Registro Nacional de Veículos                              V - disponibilizar todas as informações e os documentos necessários em caso
+Automotores - Renavam.                                                                                    de eventual fiscalização por órgãos oficiais competentes;
+            § 4º O órgão máximo executivo de trânsito da União estabelecerá os                                        VI - emitir Nota Fiscal Eletrônica - NF-e correspondente às operações descritas
+procedimentos, requisitos e especificações técnicas relativos à utilização do Renave para                 no inciso III, do caput, observada a necessária correspondência e compatibilidade entre o
+o controle do uso de placas de experiência e para o registro das movimentações de                         documento fiscal emitido e os registros eletrônicos realizados no Renave, na forma
+entrada e saída de veículos objeto de reforma ou recuperação.                                             estabelecida pelo órgão máximo executivo de trânsito da União; e
+            Art. 2º Para os fins desta Resolução, considera-se:
+            I - estabelecimento: pessoa jurídica regularmente constituída e representada                              VII - garantir a veracidade e a integridade das informações prestadas no
+que execute reformas ou recuperação de veículos ou que exerça atividade de compra                         cumprimento desta Resolução.
+e venda ou desmonte de veículos automotores, novos ou usados;                                                         Art. 6º Compete à integradora:
+            II - registro eletrônico de estoque: lançamento eletrônico realizado no                                   I - solicitar a autorização ao órgão máximo executivo de trânsito da União
+Renave referente à movimentação de entrada e saída de veículos no estoque do                              para operar no Renave;
+estabelecimento;                                                                                                      II - desenvolver e manter o sistema de integração, submetendo-o à
+            III - sistema de integração: sistema privado, plenamente interoperável com o                  homologação pelo órgão máximo executivo de trânsito da União;
+Renave, contratado pelo estabelecimento, a fim de viabilizar a comunicação eletrônica                                 III - observar e implementar as diretrizes e os procedimentos estabelecidos
+e a efetivação do registro eletrônico de estoque;                                                         pelo órgão máximo executivo de trânsito da União na operação do Renave; e
+            IV - integradora: entidade privada, contratada pelo estabelecimento,                                      IV - disponibilizar todas as informações e os documentos em caso de
+responsável pelo desenvolvimento, manutenção e operação do sistema de integração;                         eventual fiscalização por órgãos oficiais competentes.
+            V - entidades registradoras: pessoas jurídicas autorizadas pelo Banco Central                             CAPÍTULO III
+do Brasil que operam, em caráter principal ou acessório, sistema de registro de ativos                                DA ADESÃO AO RENAVE
+financeiros;                                                                                                          Art. 7º Os estabelecimentos de que trata esta Resolução deverão solicitar sua
+            VI - título do negócio jurídico: compra, venda, transferência entre                           adesão ao Renave cadastrando sua solicitação junto ao órgão máximo executivo de
+estabelecimentos, consignação e execução de garantia real sobre veículo automotor;                        trânsito da União, por meio do sistema Credencia, devendo apresentar em seu objeto
+            VII - veículo em estoque: veículo novo ou usado adquirido pelo                                social e na Classificação Nacional de Atividades Econômicas - CNAE atividade econômica
+estabelecimento para fins de comercialização, com correspondente registro eletrônico de                   principal compatível com uma das seguintes atividades:
+entrada ativo no Renave;                                                                                              I - compra e venda de veículos automotores novos ou usados;
+            VIII - veículo consignado: veículo entregue ao estabelecimento para fins de                               II - atividade de instituição credora, quando relacionada a operações com
+comercialização, pelo proprietário, por meio de contrato eletrônico de consignação, sem                   veículos automotores, sendo a adesão facultativa; ou
+a transferência da propriedade;                                                                                       III - outras atividades econômicas definidas pelo órgão máximo executivo de
+            IX - veículo em estoque vinculado: veículo em estoque do estabelecimento que:
+            a) apresentar pendências, restrições ou débitos não liquidados registrados no                 trânsito da União diretamente associadas às atividades previstas no art. 330 do Código
+Renavam ou em outros sistemas integrados, inseridos após o respectivo registro de                         de Trânsito Brasileiro.
+entrada no estoque; ou                                                                                                § 1º A adesão ao Renave pelos estabelecimentos ocorrerá mediante
+            b) tenha sido retomado mediante procedimento judicial ou extrajudicial;                       utilização de sistema de integração operado por integradora autorizada pelo órgão
+            X - identificação prévia de entrada: validação das informações de                             máximo executivo de trânsito da União, podendo os órgãos ou entidades executivos de
+identificação do veículo de forma eletrônica, na forma estabelecida pelo órgão máximo                     trânsito dos Estados e do Distrito Federal estabelecer procedimentos complementares
+executivo de trânsito da União, que ocorrerá previamente à sua entrada no estoque do                      de operação local, desde que não imponham restrições incompatíveis com os padrões
+estabelecimento;                                                                                          nacionais de interoperabilidade, governança e acesso ao sistema definidos pelo órgão
+            XI - termo de entrega de veículo para entrada em estoque: documento                           máximo executivo de trânsito da União.
+eletrônico emitido pelo Renave que registra a intenção de entrada imediata do veículo                                 § 2º A adesão ao Renave por estabelecimentos que comercializem veículos novos é
+no estoque do estabelecimento, e que somente será emitido mediante assinatura                             obrigatória em todo o território nacional, vedados o registro, o licenciamento e o emplacamento
+eletrônica do proprietário, nos termos de regulamentação específica; e                                    de veículos novos sem o prévio registro eletrônico de entrada em estoque no Renave.
+
+        Este documento pode ser verificado no endereço eletrônico                                    6                                  Documento assinado digitalmente conforme MP nº 2.200-2 de 24/08/2001,
+        http://www.in.gov.br/autenticidade.html, pelo código 06022026063000006                                                              que institui a Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil.
+                                                                                 Seção 1 - Edição Extra             ISSN 1677-7042                      Nº 120-C, terça-feira, 30 de junho de 2026
+
+             Art. 8º A solicitação de adesão ao Renave no sistema Credencia poderá ser                                VII - o número e a chave da NF-e de venda, devendo o documento fiscal ser
+realizada, a critério do estabelecimento:                                                                 emitido de forma integrada e sincronizada com o respectivo registro eletrônico realizado
+             I - diretamente; ou                                                                          no Renave, conforme procedimentos estabelecidos pelo órgão máximo executivo de
+             II - por intermédio de integradora autorizada pelo órgão máximo executivo                    trânsito da União; e
+de trânsito da União.                                                                                                 VIII - a data de reconhecimento de firma da assinatura do vendedor ou a
+             § 1º A solicitação de adesão ao Renave produzirá os mesmos efeitos jurídicos                 data e hora da assinatura eletrônica avançada ou qualificada, nos termos do art. 123,
+e operacionais, independentemente de ter sido realizada diretamente ou por intermédio                     § 4º, incisos I e II, do Código de Trânsito Brasileiro, da Lei nº 14.063, de 23 de
+de integradora autorizada, desde que mediante utilização de certificado digital e-CNPJ                    setembro de 2020, e de regulamentação específica.
+válido do estabelecimento.                                                                                            Parágrafo único. A identificação prévia de entrada do veículo de que trata o
+             § 2º A escolha da integradora autorizada para realizar o cadastramento da                    inciso II, do caput, poderá ser substituída por vistoria veicular, nos termos de
+solicitação de adesão ao Renave é prerrogativa do estabelecimento, que assume integral                    regulamentação específica, a critério do estabelecimento.
+responsabilidade pela contratação e pela atuação da integradora no âmbito dessa                                       Art. 16. O registro eletrônico de estoque referente à entrada de veículo
+solicitação.                                                                                              usado que já é de propriedade do estabelecimento é informado ao Renave por meio
+             § 3º Na hipótese de cadastramento por intermédio de integradora                              eletrônico, conforme manual da solução tecnológica disponibilizada pelo órgão máximo
+autorizada, o sistema de integração do estabelecimento deverá ser o homologado para                       executivo de trânsito da União, e deverá conter, no mínimo:
+a respectiva integradora.                                                                                             I - a identificação do estabelecimento proprietário do veículo;
+             Art. 9º As pessoas jurídicas interessadas em atuarem como integradoras                                   II - a identificação prévia de entrada do veículo, na forma estabelecida pelo
+deverão apresentar solicitação ao órgão máximo executivo de trânsito da União por                         órgão máximo executivo de trânsito da União;
+meio do sistema Credencia, devendo atender aos requisitos técnicos, financeiros,                                      III - a data de entrada do veículo no estabelecimento;
+societários, jurídicos e fiscais detalhados no Anexo desta Resolução, sujeitando-se às                                IV - o valor do veículo; e
+sanções cabíveis em caso de descumprimento desses requisitos.                                                         V - o título do negócio jurídico referente à "entrada em estoque de veículo
+             § 1º Após a autorização pelo órgão máximo executivo de trânsito da União,                    próprio".
+a integradora poderá iniciar suas operações no Renave mediante obtenção da                                            Parágrafo único. A identificação prévia de entrada do veículo de que trata o
+autorização complementar do órgão ou entidade executivo de trânsito do Estado ou do                       inciso II, do caput, poderá ser substituída por vistoria veicular, nos termos de
+Distrito Federal em cuja circunscrição pretenda atuar, observadas as disposições desta                    regulamentação específica, a critério do estabelecimento.
+Resolução.                                                                                                            Art. 17. O registro eletrônico de estoque referente à entrada de veículo
+             § 2º A autorização complementar de que trata o § 1º não poderá ser                           usado objeto de propriedade consolidada de instituição credora é informado pelo
+condicionada ao cumprimento de requisitos técnicos, financeiros, societários, jurídicos e                 estabelecimento ao Renave por meio eletrônico, conforme manual da solução
+fiscais distintos ou adicionais àqueles estabelecidos nesta Resolução e em seu Anexo.                     tecnológica disponibilizada pelo órgão máximo executivo de trânsito da União, e deverá
+             § 3º O órgão máximo executivo de trânsito da União poderá dispensar a                        conter, no mínimo:
+exigência da autorização complementar de que trata o § 1º quando constatar que:                                       I - a identificação da instituição credora detentora da propriedade
+             I - o órgão ou entidade executivo de trânsito do Estado ou do Distrito                       consolidada do veículo;
+Federal não observa o disposto no § 2º ou as diretrizes, os requisitos técnicos, os                                   II - a identificação prévia de entrada do veículo, na forma estabelecida pelo
+padrões nacionais de interoperabilidade, governança e acesso ao sistema definidos pelo                    órgão máximo executivo de trânsito da União;
+órgão máximo executivo de trânsito da União;                                                                          III - o Número Sequencial Único - NSU, referente ao procedimento de
+             II - os procedimentos adotados pelo órgão ou entidade executivo de trânsito                  execução extrajudicial de veículo automotor, gerado pelo órgão máximo executivo de
+do Estado ou do Distrito Federal para emissão da autorização complementar impõem                          trânsito da União, ou, na hipótese de retomada de posse por meio de procedimento
+restrições indevidas à concorrência ou comprometem a livre atuação das integradoras                       judicial ou de execução extrajudicial realizada por Cartório de Registro de Títulos e
+autorizadas; ou                                                                                           Documentos, o respectivo número do processo ou do registro;
+             III - o órgão ou entidade executivo de trânsito do Estado ou do Distrito                                 IV - a data de entrada do veículo no estabelecimento;
+Federal optar por não estabelecer procedimento próprio de autorização complementar,                                   V - o valor do veículo; e
+acompanhando as operações do Renave exclusivamente por meio da interoperabilidade                                     VI - o título do negócio jurídico referente à "entrada em estoque de veículo
+com os sistemas do órgão máximo executivo de trânsito da União.                                           retomado".
+             Art. 10. Os estabelecimentos e as integradoras deverão possuir certificado                               § 1º O disposto no caput somente se aplica nos casos em que a instituição
+digital e-CNPJ, padrão ICP-Brasil, válido, e apresentar ao órgão máximo executivo de                      credora exerceu a faculdade de adesão ao Renave, nos termos do art. 7º, inciso II.
+trânsito da União os documentos e comprovantes por ele definidos.                                                     § 2º A identificação prévia de entrada do veículo de que trata o inciso II do
+             § 1º Os requerimentos serão analisados pelo órgão máximo executivo de                        caput poderá ser substituída, nos casos de procedimento de execução extrajudicial de
+trânsito da União no prazo máximo de 30 dias, contados da data de protocolo da                            veículo automotor integrado a subsistema informatizado específico organizado e
+solicitação, admitida a prorrogação, uma única vez por igual período, mediante                            mantido pelo órgão máximo executivo de trânsito da União, pelo Auto de Apreensão
+justificativa fundamentada.                                                                               Extrajudicial ou pelo Termo de Entrega ou de Disponibilização Voluntária.
+             § 2º Encontradas pendências, o interessado será comunicado                                               Art. 18. O registro eletrônico de estoque referente à venda de veículo usado
+eletronicamente, e o processo de autorização ficará sobrestado, interrompendo-se o                        é informado pelo estabelecimento ao Renave por meio eletrônico, conforme manual da
+prazo de que trata o § 1º, até que as pendências sejam sanadas.                                           solução tecnológica disponibilizada pelo órgão máximo executivo de trânsito da União,
+             § 3º Caso as pendências não sejam sanadas no prazo máximo de 30 dias,                        e deverá conter, no mínimo:
+contados da comunicação de que trata o § 2º, o processo de autorização será                                           I - a identificação do estabelecimento vendedor do veículo;
+indeferido, e o interessado deverá submeter nova solicitação, caso tenha interesse.                                   II - a identificação do veículo, incluindo o número do Certificado de Registro
+             § 4º É responsabilidade do requerente manter atualizadas suas informações                    de Veículo e o respectivo código de segurança;
+de contato e acompanhar o andamento do respectivo processo por meio do sistema                                        III - a identificação do comprador do veículo;
+Credencia e do Sistema Eletrônico de Informações - SEI, do Ministério dos                                             IV - a data de saída do veículo do estabelecimento;
+Transportes.                                                                                                          V - o valor da venda do veículo;
+             CAPÍTULO IV                                                                                              VI - o título do negócio jurídico realizado; e
+             DOS REGISTROS ELETRÔNICOS DAS MOVIMENTAÇÕES                                                              VII - o número e a chave da NF-e de venda, devendo o documento fiscal ser
+             Art. 11. O registro eletrônico de estoque de entrada no Renave implica a                     emitido de forma integrada e sincronizada com o respectivo registro eletrônico realizado
+anotação informativa de "veículo em estoque" ou a restrição "veículo em estoque                           no Renave, conforme procedimentos estabelecidos pelo órgão máximo executivo de
+vinculado" no cadastro do veículo no sistema Renavam.                                                     trânsito da União.
+             § 1º A anotação informativa e a restrição de que tratam o caput somente                                  § 1º Para fins do registro eletrônico de estoque de saída, considera-se
+serão retiradas com o registro eletrônico de estoque de saída no Renave ou com a                          comprador a pessoa identificada como destinatária do veículo na operação de venda,
+regularização das pendências ou restrições ou com a liquidação dos débitos, conforme                      independentemente da conclusão da transferência de propriedade.
+o caso.                                                                                                               § 2º A formalização da operação de venda de veículo usado dar-se-á
+             § 2º Os registros eletrônicos de estoque somente serão realizados em                         mediante a emissão da NF-e de saída, acompanhada da Autorização para Transferência
+relação a veículos que não possuam restrições impeditivas ou débitos não liquidados.                      de Propriedade do Veículo em Meio Digital assinada eletronicamente, nos termos de
+             Art. 12. O registro eletrônico de estoque referente à compra de veículo novo                 regulamentação específica.
+é atribuído ao estabelecimento após o pré-cadastro do veículo no Renavam, realizado                                   § 3º O proprietário que adquirir de estabelecimento veículo usado registrado
+pelo fabricante ou montadora, pela importadora ou, no caso de importação por pessoa                       no Renave deverá, para fins de circulação, providenciar a transferência de propriedade
+física, pela Receita Federal do Brasil.                                                                   do veículo usado, por meio do registro, do licenciamento e do emplacamento, quando
+             § 1º O estabelecimento responsável pela compra de veículo novo será                          for o caso, junto ao órgão ou entidade executivo de trânsito competente, conforme
+identificado com base na informação do faturado atribuída no pré-cadastro do veículo                      regulamentação específica.
+no Renavam.                                                                                                           § 4º A expedição de novo Certificado de Registro de Veículo em nome do
+             § 2º O registro eletrônico de estoque de entrada de veículo novo no Renave                   comprador será informada ao estabelecimento vendedor por meio do Renave.
+deverá ser acompanhado da identificação prévia de entrada do veículo, na forma                                        Art. 19. O registro eletrônico de estoque referente à transferência entre
+estabelecida pelo órgão máximo executivo de trânsito da União.                                            estabelecimentos de veículo novo ou usado será solicitado pelo estabelecimento
+             § 3º A identificação prévia de entrada do veículo de que trata o § 2º poderá                 vendedor do veículo ao Renave, por meio eletrônico, conforme manual da solução
+ser substituída por vistoria veicular, nos termos de regulamentação específica, a critério                tecnológica disponibilizada pelo órgão máximo executivo de trânsito da União, e deverá
+do estabelecimento responsável.                                                                           conter, no mínimo:
+             Art. 13. O registro eletrônico de estoque referente à venda de veículo novo                              I - a identificação do estabelecimento vendedor;
+será informado pelo estabelecimento ao Renave por meio eletrônico, conforme manual                                    II - a identificação prévia de entrada do veículo, na forma estabelecida pelo
+da solução tecnológica disponibilizada pelo órgão máximo executivo de trânsito da                         órgão máximo executivo de trânsito da União;
+União, e deverá conter, no mínimo:                                                                                    III - a identificação do estabelecimento comprador;
+             I - a identificação do estabelecimento vendedor do veículo;                                              IV - a data de saída do veículo do estabelecimento vendedor;
+             II - a identificação do veículo;                                                                         V - o valor da venda do veículo;
+             III - a identificação do comprador do veículo;                                                           VI - o título do negócio jurídico; e
+             IV - a data de saída do veículo do estabelecimento;                                                      VII - o número e a chave da NF-e de venda, devendo o documento fiscal ser
+             V - o valor da venda do veículo;                                                             emitido de forma integrada e sincronizada com o respectivo registro eletrônico realizado
+             VI - o título do negócio jurídico; e                                                         no Renave, conforme procedimentos estabelecidos pelo órgão máximo executivo de
+             VII - o número e a chave da NF-e de venda, devendo o documento fiscal ser                    trânsito da União.
+emitido de forma integrada e sincronizada com o respectivo registro eletrônico realizado                              § 1º A transferência de que trata o caput somente será realizada entre
+no Renave, conforme procedimentos estabelecidos pelo órgão máximo executivo de                            estabelecimentos aderidos ao Renave.
+trânsito da União.                                                                                                    § 2º O registro eletrônico de estoque referente à transferência entre
+             Parágrafo único. O proprietário que adquirir veículo novo registrado no                      estabelecimentos será concluído após confirmação do estabelecimento comprador no
+Renave deverá, para fins de circulação, providenciar o registro, o licenciamento e o                      Renave.
+emplacamento do veículo junto ao órgão ou entidade executivo de trânsito competente,                                  § 3º O registro eletrônico de entrada em estoque do veículo em nome do
+conforme regulamentação específica.                                                                       estabelecimento comprador será realizado exclusivamente em meio digital e, após sua
+             Art. 14. Na compra de veículos usados, o estabelecimento deve:                               conclusão, deverá ser providenciada a correspondente transferência de propriedade
+             I - emitir a respectiva NF-e de compra; e                                                    junto ao órgão ou entidade executivo de trânsito competente, conforme regulamentação
+             II - assinar a Autorização para Transferência de Propriedade do Veículo em                   específica.
+Meio Digital, conforme regulamentação específica.                                                                     § 4º A identificação prévia de entrada do veículo de que trata o inciso II, do
+             Art. 15. O registro eletrônico de estoque referente à compra de veículo                      caput, poderá ser substituída por vistoria veicular, nos termos de regulamentação
+usado é informado pelo estabelecimento ao Renave por meio eletrônico, conforme                            específica, a critério do estabelecimento comprador.
+manual da solução tecnológica disponibilizada pelo órgão máximo executivo de trânsito                                 Art. 20. O estabelecimento será consignatário de veículo consignado para
+da União, e deverá conter, no mínimo:                                                                     venda, nos termos de contrato eletrônico de consignação, até a saída do veículo por
+             I - a identificação do estabelecimento comprador do veículo;                                 venda ou distrato contratual, respondendo pelas infrações de trânsito cometidas nesse
+             II - a identificação prévia de entrada do veículo, na forma estabelecida pelo                período.
+órgão máximo executivo de trânsito da União;                                                                          § 1º A consignação de veículo para fins de comercialização por
+             III - a identificação do vendedor do veículo;                                                estabelecimento integra a escrituração obrigatória prevista no art. 330 do Código de
+             IV - a data de entrada do veículo no estabelecimento;                                        Trânsito Brasileiro, e deverá, necessariamente, ser formalizada por meio de contrato
+             V - o valor da compra do veículo;                                                            eletrônico registrado no Renave, vedada a realização de venda ou intermediação
+             VI - o título do negócio jurídico;                                                           comercial sem o correspondente registro eletrônico prévio.
+
+        Este documento pode ser verificado no endereço eletrônico                                   7                                  Documento assinado digitalmente conforme MP nº 2.200-2 de 24/08/2001,
+        http://www.in.gov.br/autenticidade.html, pelo código 06022026063000007                                                             que institui a Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil.
+                                                                                  Seção 1 - Edição Extra              ISSN 1677-7042                     Nº 120-C, terça-feira, 30 de junho de 2026
+
+             § 2º O contrato eletrônico de consignação deverá ser firmado digitalmente                                  § 3º Nas hipóteses que envolvam indícios de fraude ou irregularidades
+pelo estabelecimento e pelo consignante proprietário por meio de seu sistema de                            relacionadas ao Renave praticadas por estabelecimentos, a apuração dos fatos será
+integração, observadas as seguintes regras:                                                                realizada de forma conjunta entre o órgão máximo executivo de trânsito da União e o
+             I - o estabelecimento deverá utilizar certificado digital e-CNPJ válido;                      órgão ou entidade executivo de trânsito competente, cabendo a este a aplicação da
+             II - o consignante, quando pessoa jurídica, deverá utilizar certificado digital e-
+CNPJ válido; e                                                                                             penalidade prevista no caput.
+             III - o consignante, quando pessoa física, poderá utilizar assinatura eletrônica                           Art. 26. O estabelecimento que incorrer reiteradamente nas infrações
+qualificada ou avançada, nos termos do art. 123, § 4º, incisos I e II, do Código de                        previstas no art. 25 poderá ter sua adesão ao Renave cancelada pelo órgão máximo
+Trânsito Brasileiro, da Lei nº 14.063, de 23 de setembro de 2020 e de regulamentação                       executivo de trânsito da União, mediante processo administrativo.
+específica.                                                                                                             § 1º O cancelamento da adesão somente será aplicado nos casos de
+             § 3º O contrato eletrônico de consignação observará modelo padrão                             reincidência ou de prática grave que comprometa a regularidade, a confiabilidade ou a
+estabelecido pelo órgão máximo executivo de trânsito da União em manual da solução                         integridade dos registros eletrônicos.
+tecnológica, e conterá cláusulas fixas e campos parametrizáveis.                                                        § 2º O estabelecimento cuja adesão tenha sido cancelada ficará impedido de
+             § 4º Após a validação do contrato eletrônico de consignação, será iniciada a
+operação de venda e incluída no Renave a anotação informativa de "veículo consignado                       apresentar novo pedido de adesão pelo prazo de 180 dias, contados da decisão
+em processo de transferência".                                                                             administrativa definitiva.
+             § 5º O proprietário que adquirir de estabelecimento veículo consignado                                     Art. 27. As integradoras autorizadas estarão sujeitas às seguintes sanções
+registrado no Renave deverá, para fins de circulação, providenciar a transferência de                      administrativas, a serem aplicadas pelo órgão máximo executivo de trânsito da União,
+propriedade do veículo consignado, mediante seu registro, licenciamento e                                  mediante processo administrativo:
+emplacamento, quando cabíveis, junto ao órgão ou entidade executivo de trânsito                                         I - advertência;
+competente, conforme regulamentação específica.                                                                         II - suspensão temporária do acesso ao Renave; ou
+             § 6º A transferência de propriedade do veículo consignado somente ocorrerá
+                                                                                                                        III - desautorização para operar no Renave.
+após a assinatura da Autorização para Transferência de Propriedade do Veículo em Meio
+Digital, conforme regulamentação específica, pelo proprietário consignante.                                             § 1º A suspensão será aplicada nos casos de descumprimento de requisitos
+             § 7º Caso o proprietário consignante não assine a Autorização para                            técnicos, operacionais, de governança, de segurança da informação ou de obrigações
+Transferência de Propriedade do Veículo em Meio Digital no prazo de 30 dias, ou                            previstas nesta Resolução.
+cancele o contrato eletrônico de consignação, a venda será cancelada, com a baixa da                                    § 2º A desautorização será aplicada nos casos de infração grave ou de
+anotação informativa no Renave, permanecendo válidas as restrições decorrentes de                          reincidência, especialmente quando a conduta comprometer a integridade, a segurança
+eventual operação de financiamento vinculada ao veículo até a restituição integral dos                     ou a confiabilidade do sistema.
+valores desembolsados pela instituição credora.                                                                         § 3º A integradora desautorizada ficará impedida de apresentar novo pedido
+             § 8º O contrato eletrônico de consignação poderá ser cancelado a qualquer
+momento por ambas as partes, desde que antes da assinatura da Autorização para                             de autorização pelo prazo de 180 dias, contados da decisão administrativa definitiva.
+Transferência de Propriedade do Veículo em Meio Digital e, nos casos de financiamento                                   § 4º Os órgãos ou entidades executivos de trânsito dos Estados e do Distrito
+com garantia de alienação fiduciária, antes da formalização do respectivo contrato de                      Federal poderão suspender ou revogar a autorização complementar concedida à
+financiamento.                                                                                             integradora para atuação em sua circunscrição, quando constatado o descumprimento
+             § 9º Na hipótese prevista no § 8º, a informação do cancelamento do                            das disposições desta Resolução, de seus regulamentos ou dos procedimentos
+contrato eletrônico de consignação será disponibilizada de forma instantânea e                             operacionais por eles estabelecidos, devendo comunicar imediatamente os fatos e os
+simultânea ao estabelecimento, ao proprietário consignante e, quando houver operação                       fundamentos da decisão ao órgão máximo executivo de trânsito da União.
+de financiamento em curso, à instituição credora responsável pelos procedimentos de                                     § 5º A suspensão ou revogação da autorização complementar concedida
+apontamento e registro contratual da garantia.
+             § 10. Na hipótese prevista no § 8º, o estabelecimento deverá emitir a                         pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal não
+respectiva NF-e de devolução de mercadoria em consignação e registrar a saída no                           implica, por si só, a suspensão ou a desautorização da integradora no âmbito nacional,
+Renave, restituindo a posse do veículo ao proprietário.                                                    devendo os fatos que motivaram a medida ser comunicados ao órgão máximo executivo
+             Art. 21. Em caso de falência ou liquidação judicial de estabelecimento de                     de trânsito da União para avaliação e eventual instauração do procedimento
+compra e venda de veículos, os veículos registrados em seu estoque poderão integrar                        administrativo cabível.
+a massa falida, observada a legislação específica, cabendo ao administrador judicial a                                  Art. 28. A aplicação das sanções previstas neste Capítulo observará o devido
+gestão das movimentações no Renave.                                                                        processo administrativo, assegurados o contraditório, a ampla defesa e o direito à
+             § 1º Nas hipóteses previstas no caput, os veículos consignados permanecerão
+                                                                                                           interposição de recursos, nos termos da legislação aplicável.
+vinculados aos respectivos proprietários consignantes, não integrando a massa falida do
+estabelecimento, devendo os contratos eletrônicos de consignação ser cancelados no                                      § 1º As penalidades somente produzirão efeitos após decisão administrativa
+Renave, com a correspondente baixa do registro de entrada em estoque e a restituição                       definitiva.
+da posse ao proprietário.                                                                                               § 2º Poderá ser adotada pelo órgão máximo executivo de trânsito da União
+             § 2º Os veículos integrantes do estoque vinculado relacionados a operações                    medida cautelar de bloqueio de acesso ao Renave, antes da conclusão do processo
+de crédito, mediante constituição de garantia real regularmente registrada no Renave e                     administrativo, quando houver indícios relevantes de irregularidade e risco de dano de
+nos sistemas destinados ao registro de informações relativas a garantias constituídas                      difícil reparação à confiabilidade ou à segurança do sistema.
+sobre veículos automotores, permanecerão afetados à satisfação do crédito garantido,                                    § 3º O bloqueio cautelar também poderá ser aplicado em caso de
+observado o disposto na legislação específica aplicável, não se sujeitando aos efeitos
+gerais da arrecadação da massa falida naquilo que for incompatível com o direito real                      inadimplemento de valores devidos ao órgão máximo executivo de trânsito da União
+de garantia.                                                                                               relativos à utilização dos serviços do Renave, perdurando até a regularização da
+             § 3º Os procedimentos de regularização e atualização dos registros do                         pendência.
+Renave decorrentes da superação das situações previstas no caput serão definidos pelo                                   § 4º A medida cautelar será devidamente motivada e poderá ser revista a
+órgão máximo executivo de trânsito da União.                                                               qualquer tempo, cessando com a superação das causas que a justificaram ou com a
+             Art. 22. Em caso de incorporação, fusão, cisão ou sucessão empresarial                        decisão final do processo administrativo.
+regularmente registrada, a nova pessoa jurídica poderá assumir a operação dos veículos                                  CAPÍTULO VII
+em estoque ou em consignação vinculados ao estabelecimento sucedido, mediante
+                                                                                                                        DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+atualização cadastral junto ao órgão máximo executivo de trânsito da União, garantindo
+a continuidade da escrituração no Renave.                                                                               Art. 29. O cadastramento e habilitação dos estabelecimentos e das
+             § 1º A assunção da operação pela sucessora não prejudicará a validade dos                     integradoras no Renave implicam autorização de acesso aos seus dados de NF-e junto
+registros eletrônicos anteriormente realizados no Renave, nem a eficácia das garantias                     ao Sistema Público de Escrituração Digital - SPED, para fins exclusivos de
+e restrições regularmente constituídas.                                                                    operacionalização do Renave.
+             § 2º O órgão máximo executivo de trânsito da União poderá estabelecer                                      Art. 30. O acesso ao Renave será realizado mediante utilização de certificado
+procedimentos complementares para regularização cadastral, continuidade operacional e                      digital e-CNPJ, padrão ICP-Brasil, válido, sendo vedado o acesso ao sistema com
+atualização da escrituração eletrônica nas hipóteses previstas no caput.                                   certificado expirado, suspenso ou revogado, hipótese em que será efetuado o bloqueio
+             CAPÍTULO V
+             DA COMUNICAÇÃO ENTRE OS ECOSSISTEMAS FINANCEIRO E DE TRÂNSITO                                 automático dos acessos até a regularização.
+             Art. 23. Os órgãos ou entidades executivos de trânsito dos Estados e do                                    Art. 31. O acesso e a utilização dos dados constantes do Renave pelos
+Distrito Federal deverão manter integração e interoperabilidade com os sistemas de                         estabelecimentos, integradoras e entidades registradoras, dentre outras entidades
+registro de ativos financeiros referentes às garantias constituídas sobre veículos                         privadas, serão realizados exclusivamente para as finalidades de escrituração das
+automotores em operações de financiamento para aquisição desses veículos, operados                         movimentações de entrada e saída de veículos e demais objetivos previstos nesta
+por entidades registradoras, observadas as diretrizes, os requisitos técnicos, os padrões                  Resolução, vedada sua utilização para finalidade diversa.
+de interoperabilidade e os procedimentos estabelecidos pelo órgão máximo executivo de                                   Parágrafo único. O tratamento dos dados de que trata o caput deverá
+trânsito da União, com a finalidade de viabilizar:                                                         observar os mecanismos de governança, integridade, segurança da informação e
+             I - o acompanhamento sistêmico dos apontamentos, gravames e restrições
+incidentes sobre veículos automotores;                                                                     proteção de dados estabelecidos pelo órgão máximo executivo de trânsito da União, na
+             II - a inserção e a baixa de restrições; e                                                    qualidade de controlador dos dados.
+             III - a validação das informações necessárias à constituição, manutenção e                                 Art. 32. A prestação de serviços de integração sistêmica ao Renave pelas
+extinção das garantias.                                                                                    integradoras autorizadas deverá observar os valores de preço público estabelecidos pelo
+             § 1º O órgão máximo executivo de trânsito da União estabelecerá                               órgão máximo executivo de trânsito da União.
+integrações específicas com os sistemas de registro de ativos financeiros de que trata                                  § 1º O órgão máximo executivo de trânsito da União estabelecerá, por ato
+o caput, com a finalidade de monitoramento, supervisão e identificação de                                  normativo próprio, os valores mínimo e máximo a serem cobrados pela prestação dos
+inconsistências, indícios de irregularidades e padrões atípicos de operação, bem como
+                                                                                                           serviços de integração ao Renave, observados os princípios da modicidade, da
+para adoção de mecanismos preventivos e corretivos destinados à preservação da lisura,
+da integridade e da conformidade das transações de compra e venda de veículos.                             transparência, da proporcionalidade e da previsibilidade dos custos para os usuários do
+             § 2º Os mecanismos preventivos e corretivos de que trata o § 1º serão                         sistema.
+definidos pelo órgão máximo executivo de trânsito da União.                                                             § 2º Os valores de que trata o § 1º poderão ser atualizados periodicamente
+             Art. 24. As instituições credoras poderão consultar a situação dos veículos                   pelo órgão máximo executivo de trânsito da União, mediante critérios técnicos que
+em estoque vinculados ao contrato de garantia diretamente ou por meio dos agentes                          considerem, entre outros fatores:
+envolvidos na operação, observadas as regras de acesso, governança e sigilo aplicáveis                                  I - os custos operacionais e tecnológicos necessários à prestação do
+e definidas pelo órgão máximo executivo de trânsito da União.                                              serviço;
+             CAPÍTULO VI
+             DAS SANÇÕES                                                                                                II - o volume de transações processadas no sistema;
+             Art. 25. A falta de escrituração dos livros de registro de entrada e saída de                              III - a necessidade de garantir a sustentabilidade operacional das integradoras
+veículos, físicos ou eletrônicos, o atraso em sua realização, a fraude na escrituração ou                  autorizadas; e
+a recusa de sua exibição à autoridade competente sujeitam o estabelecimento à                                           IV - a promoção da concorrência e a prevenção de práticas abusivas de
+aplicação da multa prevista para infração gravíssima, nos termos do art. 330, § 5º, do                     mercado.
+Código de Trânsito Brasileiro, independentemente das demais cominações legais                                           § 3º É vedada às integradoras a cobrança de valores inferiores ou superiores
+cabíveis.                                                                                                  aos limites estabelecidos pelo órgão máximo executivo de trânsito da União ou a
+             § 1º A penalidade prevista no caput será aplicada pelo órgão ou entidade                      imposição de condicionantes que vinculem o acesso ao Renave à contratação de outros
+executivo de trânsito dos Estados e do Distrito Federal no âmbito de sua
+circunscrição.                                                                                             serviços não relacionados à sua finalidade.
+             § 2º No caso de registro eletrônico de estoque, a integradora responderá                                   § 4º As integradoras deverão dar ampla publicidade aos valores cobrados
+solidariamente com o estabelecimento quando ficar comprovado que a infração                                pelos serviços prestados, assegurando transparência e acesso prévio às informações
+decorreu de sua ação ou omissão.                                                                           pelos estabelecimentos usuários do sistema.
+
+         Este documento pode ser verificado no endereço eletrônico                                   8                                  Documento assinado digitalmente conforme MP nº 2.200-2 de 24/08/2001,
+         http://www.in.gov.br/autenticidade.html, pelo código 06022026063000008                                                             que institui a Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil.
+                                                                                           Seção 1 - Edição Extra                                 ISSN 1677-7042                     Nº 120-C, terça-feira, 30 de junho de 2026
+
+             Art. 33. Os estabelecimentos de que trata o art. 330 do Código de Trânsito                                                             Apresentar prova de regularidade fiscal perante a Fazenda Nacional,
+Brasileiro, as integradoras e os órgãos ou entidades executivos de trânsito terão o prazo                                               mediante certidão expedida conjuntamente pela Secretaria da Receita Federal do Brasil
+de 90 dias, contados da data de publicação desta Resolução, para se adequarem às suas                                                   - RFB e pela Procuradoria-Geral da Fazenda Nacional - PGFN, referente a todos os
+disposições.                                                                                                                            créditos tributários federais e à Dívida Ativa da União por elas administrados, inclusive
+             § 1º Durante o prazo de que trata o caput, permanecerão válidos e                                                          os relativos à Seguridade Social;
+produzirão efeitos jurídicos os credenciamentos, autorizações, integrações e                                                                        Apresentar prova de regularidade perante o Fundo de Garantia do Tempo de
+procedimentos operacionais regularmente instituídos sob a regulamentação anterior,                                                      Serviço - FGTS;
+inclusive aqueles conduzidos no âmbito dos órgãos ou entidades executivos de trânsito                                                               Apresentar prova de inexistência de débitos inadimplidos perante a Justiça
+dos Estados e do Distrito Federal.                                                                                                      do Trabalho, mediante a certidão negativa ou positiva com efeito de negativa;
+             § 2º As integradoras atualmente autorizadas ou credenciadas pelos órgãos ou                                                            Apresentar prova de inscrição no cadastro de contribuintes Distrital ou
+entidades executivos de trânsito dos Estados e do Distrito Federal deverão, no prazo                                                    Municipal relativo ao domicílio ou sede da requerente, pertinente ao seu ramo de
+previsto no caput, promover sua regularização perante o órgão máximo executivo de                                                       atividade; e
+trânsito da União, nos termos desta Resolução.                                                                                                      Apresentar prova de regularidade com a Fazenda Distrital ou Municipal do
+             § 3º Decorrido o prazo de adequação sem a correspondente regularização,                                                    domicílio ou sede da requerente.
+cessarão automaticamente os efeitos das autorizações ou credenciamentos                                                                             Caso a requerente seja isenta de tributos relacionados ao objeto, deverá
+anteriormente concedidos.                                                                                                               comprovar formalmente tal condição.
+             § 4º O órgão máximo executivo de trânsito da União monitorará a                                                                        REQUISITOS ECONÔMICO-FINANCEIROS
+adequação operacional dos agentes de que trata o caput às disposições desta                                                                         Regularidade financeira
+Resolução, podendo, mediante decisão fundamentada, prorrogar os prazos previstos no                                                                 Apresentar balanço patrimonial e demonstrações contábeis do último
+caput, total ou parcialmente, quando constatado risco relevante de descontinuidade                                                      exercício social.
+operacional, restrição significativa ao acesso ao crédito veicular ou impacto sistêmico à                                                           A integradora deverá apresentar, anualmente, balanço patrimonial e
+regularidade das operações de comercialização de veículos.                                                                              demonstrações contábeis elaborados por contador regularmente registrado no Conselho
+             Art. 34. A Resolução Contran nº 807, de 15 de dezembro de 2020, passa a                                                    Regional de Contabilidade - CRC.
+vigorar com as seguintes alterações:                                                                                                                O envio das demonstrações contábeis deverá ocorrer em até 150 dias após
+             "Art. 5º ........................................................................................................          o encerramento do respectivo exercício social.
+             ....................................................................................................................                   As integradoras que superarem volume anual de transações ou parâmetros
+             § 5º O apontamento não poderá ser realizado quando:                                                                        operacionais definidos pelo órgão máximo executivo de trânsito da União deverão
+             I - o beneficiário do financiamento for estabelecimento de que trata o art.                                                apresentar, adicionalmente, demonstrações contábeis auditadas por empresa de
+330 do Código de Trânsito Brasileiro; e                                                                                                 auditoria independente regularmente registrada na Comissão de Valores Mobiliários -
+             II - o veículo, novo ou usado, objeto do financiamento não estiver registrado                                              CVM.
+no estoque do estabelecimento no Registro Nacional de Veículos em Estoque - Renave,                                                                 Os critérios de enquadramento para exigência de auditoria independente
+nos termos de regulamentação específica." (NR)                                                                                          deverão observar o princípio da proporcionalidade, considerando o risco sistêmico, o
+             Art. 35. Ficam revogadas as Resoluções Contran nº 797, de 2 de setembro de                                                 volume financeiro das operações e a abrangência territorial da integradora.
+2020, e nº 818, de 17 de março de 2021.                                                                                                             Apresentar certidão negativa de falência, recuperação judicial ou execução
+             Art. 36. Esta Resolução entra em vigor na data de sua publicação.                                                          patrimonial.
+                                                                                                                                                    A integradora deverá comprovar capacidade econômico-financeira compatível
+                                                                 ADRUALDO DE LIMA CATÃO                                                 com o porte da operação pretendida, sendo exigido, capital social integralizado ou
+                                                                   Presidente do Conselho                                               patrimônio líquido no valor mínimo de R$ 1.000.000,00 (um milhão de reais).
+                                                                         Em exercício                                                               A integradora deverá manter, durante todo o período de autorização,
+                                                                                                                                        capacidade econômico-financeira compatível com o exigido nesta Resolução.
+                                           FERNANDA MARA DE COLIVEIRA MACEDO CARNEIRO PACOBAHYBA                                                    QUALIFICAÇÃO TÉCNICA
+                                                         p/Ministério da Educação                                                                   Segurança da Informação
+                                                                                                                                                    A integradora deverá implementar e manter sistema formal de gestão de
+                                                     RODRIGO MYNSSEN FONSECA DOS SANTOS                                                 segurança da informação.
+                                                             p/Ministério da Defesa                                                                 A comprovação do sistema formal deverá ocorrer por meio de certificação
+                                                                                                                                        ISO/IEC 27001 vigente, emitida por organismo acreditado.
+                                                        ADALBERTO FELÍCIO MALUF FILHO                                                               As integradoras em operação e aquelas que solicitarem autorização terão o
+                                              p/Ministério do Meio Ambiente e Mudança do Clima                                          prazo de 270 dias, contados da publicação desta Resolução, para obtenção e
+                                                                                                                                        comprovação da certificação de que trata o item 4.1.1.1.
+                                                         MARIÂNGELA BATISTA GALVÃO SIMÃO                                                            A dilação do prazo poderá ser concedida, em caráter excepcional e mediante
+                                                               p/Ministério da Saúde                                                    decisão motivada do órgão máximo executivo de trânsito da União, quando comprovado
+                                                                                                                                        que:
+                                                                                                                                                    O processo de certificação foi iniciado com razoável antecedência ao término
+                                                       ANTÔNIO FERNANDO SOUZA OLIVEIRA                                                  do prazo original.
+                                                     p/Ministério da Justiça e Segurança Pública                                                    O não cumprimento do prazo decorreu de circunstâncias alheias à sua
+                                                                                                                                        vontade e não imputáveis à sua conduta, devidamente demonstradas; e
+                                                          MARCOS DANIEL SOUZA DOS SANTOS                                                            A integradora mantém medidas técnicas e administrativas adequadas de
+                                                               p/Ministério das Cidades                                                 mitigação de riscos durante o período adicional.
+                                                                                                                                                    O prazo adicional será fixado pelo órgão máximo executivo de trânsito da
+                                                           ANEXO                                                                        União, de forma individualizada e proporcional à justificativa apresentada, não
+                                                                                                                                        constituindo direito subjetivo da requerente.
+            REQUISITOS PARA AUTORIZAÇÃO DE INTEGRADORAS DO RENAVE                                                                                   A dilação não afasta o dever de comprovação da certificação ao final do
+            DISPOSIÇÕES GERAIS E OBJETIVOS                                                                                              prazo concedido, sob pena de indeferimento ou cancelamento da autorização vigente,
+            Finalidade                                                                                                                  conforme o caso.
+            Este Anexo estabelece os requisitos técnicos, operacionais, econômico-                                                                  Infraestrutura Tecnológica
+financeiros e de governança aplicáveis à autorização de integradoras responsáveis pela                                                              A integradora deverá:
+integração sistêmica com o Renave.                                                                                                                  Utilizar certificado digital e-CNPJ válido;
+            Os requisitos previstos neste Anexo fundamentam-se em abordagem baseada                                                                 Adotar tecnologia ICP-Brasil para identificação e transações;
+em gestão de riscos, considerando:                                                                                                                  Manter infraestrutura tecnológica redundante e compatível com os padrões
+            O volume nacional de transações relativas à comercialização de veículos;                                                    de interoperabilidade definidos pelo órgão máximo executivo de trânsito da União;
+            O impacto patrimonial, financeiro e econômico das operações;                                                                            Comprovar Recovery Time Objective - RTO compatível com a criticidade da
+            O tratamento de dados fiscais, comerciais e financeiros sensíveis;                                                          operação, não superior a 4 horas.
+            A necessidade de assegurar continuidade operacional e mitigação de riscos                                                               Garantir rastreabilidade integral das transações, com registro imutável
+sistêmicos; e                                                                                                                           contendo, no mínimo, a identificação do usuário, o IP de origem, horário sincronizado
+            A mitigação de riscos de concentração de mercado e de conflito de                                                           com a Hora Legal Brasileira (Observatório Nacional), a operação executada, os dados de
+interesses.                                                                                                                             entrada e de saída, e o hash de integridade. Os dados devem estar disponíveis para
+            Competências e abrangência de atuação                                                                                       auditoria pelos órgãos ou entidades executivos de trânsito competentes por no mínimo
+            Compete ao órgão máximo executivo de trânsito da União autorizar,                                                           cinco anos.
+supervisionar e fiscalizar as integradoras do Renave.                                                                                               Implementar controles de prevenção a fraudes e monitoramento operacional
+            As integradoras autorizadas pelo órgão máximo executivo de trânsito da                                                      contínuo.
+União poderão atuar em todas as Unidades da Federação, sendo vedado aos órgãos ou                                                                   Localização de Dados
+entidades executivos de trânsito dos Estados e do Distrito Federal exigir autorização,                                                              O processamento primário das operações deverá ocorrer em datacenters
+credenciamento ou qualquer outra forma de habilitação adicional para sua atuação no                                                     localizados no território nacional.
+âmbito do Renave.                                                                                                                                   É admitida redundância ou backup em ambiente internacional, desde que
+            Solicitação de autorização                                                                                                  observada a Lei nº 13.709, de 14 de agosto de 2018, os regulamentos da Agência
+            A autorização será concedida exclusivamente a pessoas jurídicas constituídas                                                Nacional de Proteção de Dados - ANPD e as diretrizes do órgão máximo executivo de
+e estabelecidas no território nacional, mediante protocolo de requerimento formulado                                                    trânsito da União, na qualidade de controlador dos dados.
+por meio do sistema Credencia, acompanhado da comprovação do atendimento aos                                                                        Interoperabilidade e operação
+requisitos estabelecidos neste Anexo.                                                                                                               A integradora deverá garantir interoperabilidade plena e contínua com o
+            Com vistas a resguardar a lisura, a imparcialidade e a confiabilidade dos                                                   Renave.
+processos de escrituração eletrônica de entrada e saída de veículos, bem como a                                                                     Deverá ser utilizado o mesmo sistema de integração durante todo o ciclo de
+prevenir potenciais conflitos de interesses e assegurar adequada segregação de funções                                                  registro de um mesmo veículo, caso não haja mudança de integradora pelo
+entre os agentes que atuam no ecossistema automotivo digital, não poderão atuar como                                                    estabelecimento.
+integradoras do Renave:                                                                                                                             Deverá indicar formalmente responsável técnico pela segurança da
+            Instituições financeiras, instituições de pagamento, sociedades de crédito                                                  informação e pela continuidade operacional.
+direto, sociedades de empréstimo entre pessoas e administradoras de consórcio                                                                       A integradora deverá manter serviço de atendimento aos estabelecimentos
+autorizadas pelo Banco Central do Brasil;                                                                                               usuários, com canais de suporte técnico em horário comercial ampliado.
+            Sociedades seguradoras supervisionadas pela Superintendência de Seguros                                                                 REQUISITOS DE GOVERNANÇA E COMPLIANCE
+Privados - Susep;                                                                                                                                   Programa de Integridade
+            Leiloeiros públicos oficiais e empresas organizadoras de leilões de veículos;                                                           Comprovar a implementação de programa de integridade compatível com o
+            Empresas provedoras de sistemas de gestão de concessionárias, de lojas de                                                   seu porte e risco operacional.
+veículos, de montadoras e de importadoras de veículos;                                                                                              Apresentar política formal de privacidade e proteção de dados.
+            Operadoras de plataforma de transferência eletrônica homologadas pelo                                                                   Apresentar termo de compromisso de manutenção de sigilo, conforme
+órgão máximo executivo de trânsito da União; e                                                                                          modelo estabelecido pelo órgão máximo executivo de trânsito da União.
+            Operadoras de plataforma de assinatura eletrônica homologadas pelo órgão                                                                CONTINUIDADE E MIGRAÇÃO OPERACIONAL
+máximo executivo de trânsito da União.                                                                                                              Na hipótese de desautorização, falência ou liquidação de integradora, o
+            REQUISITOS DE HABILITAÇÃO JURÍDICA E REGULARIDADE                                                                           estabelecimento vinculado poderá promover a migração de seu sistema de integração
+            Habilitação jurídica                                                                                                        para outra integradora devidamente autorizada pelo órgão máximo executivo de trânsito
+            Apresentar ato constitutivo, estatuto ou contrato social em vigor,                                                          da União.
+devidamente registrado no órgão competente.                                                                                                         A migração deverá ser concluída no prazo máximo de 60 dias, contados da
+            Possuir objeto social compatível com atividades de desenvolvimento,                                                         data do ato que ensejou a descontinuidade da integradora originalmente contratada.
+operação ou gestão de soluções tecnológicas de integração de sistemas; e                                                                            A integradora cuja atuação tenha sido encerrada deverá assegurar a
+            Apresentar licença ou alvará de funcionamento, quando exigido pela                                                          exportação íntegra, autenticada, rastreável e auditável dos dados sob sua
+legislação aplicável.                                                                                                                   responsabilidade, observados os padrões técnicos e as diretrizes estabelecidas pelo
+            Não possuir em seu capital ou estatuto social a participação societária de                                                  órgão máximo executivo de trânsito da União.
+pessoas físicas ou jurídicas que tenham qualquer tipo de controle ou participação                                                                   Concluída a migração, a integradora desautorizada deverá promover a
+societária nas pessoas jurídicas de que trata o item 1.3.2.                                                                             eliminação segura dos dados remanescentes, ressalvadas as hipóteses legais de guarda
+            Habilitação fiscal, social e trabalhista                                                                                    obrigatória, nos termos da legislação aplicável e das diretrizes do órgão máximo
+            Estar regularmente constituída como pessoa jurídica no território nacional,                                                 executivo de trânsito da União.
+com situação cadastral ativa no Cadastro Nacional de Pessoa Jurídica - CNPJ;
+
+            Este documento pode ser verificado no endereço eletrônico                                                               9                               Documento assinado digitalmente conforme MP nº 2.200-2 de 24/08/2001,
+            http://www.in.gov.br/autenticidade.html, pelo código 06022026063000009                                                                                      que institui a Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil.
+
