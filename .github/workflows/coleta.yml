@@ -1,0 +1,22 @@
+name: Coleta
+on:
+  workflow_dispatch:
+    inputs:
+      alvos:
+        description: 'numero:ano separados por espaço'
+        required: true
+  push:
+    paths: ['alvos.txt']
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils && pip install -q requests
+      - run: ALVOS="${{ github.event.inputs.alvos || '' }}"; [ -z "$ALVOS" ] && ALVOS="$(cat alvos.txt)"; ALVOS="$ALVOS" python3 coleta.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: saida
+          path: saida
+          retention-days: 7
